@@ -1,0 +1,71 @@
+name: Validate Dataset (CSV & JSON)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate-dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate CSV/JSON schema, row counts, Hebrew normalization & README links
+        run: |
+          python3 - <<'PY'
+          import csv, json, pathlib, re
+
+          csv_path = pathlib.Path("data/hebrew_top_1000.csv")
+          json_path = pathlib.Path("data/hebrew_top_1000.json")
+          readme = pathlib.Path("README.md").read_text(encoding="utf-8")
+          license_text = pathlib.Path("LICENSE").read_text(encoding="utf-8")
+
+          assert "CC-BY-4.0" in license_text, "LICENSE must be CC-BY-4.0"
+
+          expected_fields = [
+              "rank",
+              "hebrew_niqqud",
+              "hebrew_plain",
+              "transliteration",
+              "english",
+              "french",
+              "part_of_speech",
+              "ulpan_level",
+              "category",
+              "root",
+              "root_meaning_en",
+              "root_meaning_fr",
+          ]
+
+          with csv_path.open("r", encoding="utf-8", newline="") as f:
+              reader = csv.DictReader(f)
+              assert reader.fieldnames == expected_fields, f"Unexpected CSV header: {reader.fieldnames}"
+              csv_rows = list(reader)
+
+          payload = json.loads(json_path.read_text(encoding="utf-8"))
+          assert payload.get("license") == "CC-BY-4.0"
+          assert payload.get("count") == 1000
+          json_rows = payload.get("entries") or []
+
+          assert len(csv_rows) == 1000, f"Expected 1000 CSV rows, got {len(csv_rows)}"
+          assert len(json_rows) == 1000, f"Expected 1000 JSON entries, got {len(json_rows)}"
+
+          niqqud_re = re.compile(r"[\u0591-\u05C7]")
+          hebrew_re = re.compile(r"[\u0590-\u05FF]")
+
+          for i, (cr, jr) in enumerate(zip(csv_rows, json_rows), start=1):
+              assert int(cr["rank"]) == i and int(jr["rank"]) == i, f"Rank mismatch at row {i}"
+              assert cr["hebrew_niqqud"] == jr["hebrew_niqqud"] and hebrew_re.search(cr["hebrew_niqqud"])
+              assert cr["hebrew_plain"] == jr["hebrew_plain"] and not niqqud_re.search(cr["hebrew_plain"])
+              assert cr["english"] == jr["english"] and cr["english"].strip()
+              assert cr["french"] == jr["french"] and cr["french"].strip()
+
+          fr_only_re = re.compile(
+              r"https://getdaber\.app/(outils|press|verbes|racines|docs|metiers|pdfs|oulpan-en-ligne)(/|$)",
+              re.IGNORECASE,
+          )
+          assert not fr_only_re.search(readme), "FR-only getdaber.app path found in EN README.md"
+
+          print("PASS: 1,000 CSV & JSON rows match 1:1, zero niqqud in hebrew_plain, valid CC-BY-4.0 & EN links.")
+          PY

@@ -1,0 +1,1001 @@
+rank,hebrew_niqqud,hebrew_plain,transliteration,english,french,part_of_speech,ulpan_level,category,root,root_meaning_en,root_meaning_fr
+1,לֹא,לא,lo,no,non,expression,aleph,salutations,,,
+2,אֲנִי,אני,ani,I,je,mot-outil,aleph,grammaire,,,
+3,לְ,ל,le,to / for (prefix),à / pour (préfixe),mot-outil,aleph,grammaire,,,
+4,זֶה,זה,ze,"this, it; this is (m.)","ce, ceci ; c'est (m.)",mot-outil,aleph,grammaire,,,
+5,בְּ,ב,be,in / with (prefix),dans / avec (préfixe),mot-outil,aleph,grammaire,,,
+6,אֶת,את,et,"direct object marker (definite object, not translated)",particule du COD défini (non traduite),mot-outil,aleph,grammaire,,,
+7,לִהְיוֹת,להיות,lihyot,to be,être,verbe,aleph,verbes,היה,to be,être
+8,אַתָּה,אתה,ata,you (m.),tu (masculin),mot-outil,aleph,grammaire,,,
+9,מָה,מה,ma,what,"quoi, que",mot-outil,aleph,grammaire,,,
+10,אַתְּ,את,at,you (f.),tu (féminin),mot-outil,aleph,grammaire,,,
+11,הוּא,הוא,hu,he,il,mot-outil,aleph,grammaire,,,
+12,עַל,על,al,on,sur,mot-outil,aleph,grammaire,,,
+13,וְ,ו,ve,and,et,mot-outil,aleph,grammaire,,,
+14,כׇּל,כל,kol,"all, every",tout / chaque,mot-outil,aleph,grammaire,,,
+15,לִי,לי,li,"to me, for me; (יֵשׁ לִי) I have","à moi, pour moi ; (יֵשׁ לִי) j'ai",mot-outil,aleph,grammaire,,,
+16,לָדַעַת,לדעת,lada'at,to know,savoir,verbe,aleph,verbes,ידע,to know,savoir
+17,שֶׁל,של,shel,of (possession),de (possession),mot-outil,aleph,grammaire,,,
+18,יָכוֹל,יכול,yachol,"can, to be able (I can, he can…)","pouvoir (je peux, il peut…)",adjectif,aleph,adverbes,יכל,to be able,pouvoir
+19,לַעֲשׂוֹת,לעשות,la'asot,"to do, to make",faire,verbe,aleph,verbes,עשה,"to do, to make",faire
+20,יֵשׁ,יש,yesh,there is; (with לִי…) to have; (+ infinitive) one must,il y a ; (avec לִי…) avoir ; (+ infinitif) il faut,mot-outil,aleph,grammaire,,,
+21,הִיא,היא,hi,she,elle,mot-outil,aleph,grammaire,,,
+22,לִרְצוֹת,לרצות,lirtzot,to want,vouloir,verbe,aleph,verbes,רצה,to want,vouloir
+23,טוֹב,טוב,tov,good,bon,adjectif,aleph,adjectifs,טוב,"good, well","bon, bien"
+24,אֲבָל,אבל,aval,but,mais,mot-outil,aleph,grammaire,,,
+25,לָלֶכֶת,ללכת,lalechet,"to go, to walk",aller,verbe,aleph,verbes,הלך,"to walk, to go","marcher, aller"
+26,לוֹמַר,לומר,lomar,to say,dire,verbe,aleph,verbes,אמר,to say,dire
+27,לְךָ / לָךְ,לך / לך,lecha / lach,"to you, for you (m. / f.)","à toi, pour toi (m. / f.)",mot-outil,aleph,grammaire,,,
+28,שֶׁלִּי,שלי,sheli,mine,à moi,mot-outil,aleph,grammaire,,,
+29,אֲנַחְנוּ,אנחנו,anachnu,we,nous,mot-outil,aleph,grammaire,,,
+30,עִם,עם,im,with,avec,mot-outil,aleph,grammaire,,,
+31,בְּסֵדֶר,בסדר,beseder,okay; fine; in order,d'accord ; ça va ; en ordre,expression,aleph,salutations,,,
+32,הֵם,הם,hem,they (m.),ils,mot-outil,aleph,grammaire,,,
+33,לַחְשֹׁב,לחשב,lachshov,to think,penser,verbe,aleph,verbes,חשב,"to think, to calculate","penser, calculer"
+34,שֶׁלְּךָ,שלך,shelcha,yours (m.),à toi (masc.),mot-outil,aleph,grammaire,,,
+35,אִם,אם,im,if,si,mot-outil,aleph,grammaire,,,
+36,צָרִיךְ,צריך,tzarich,"need, have to; must","il faut ; devoir, avoir besoin de",adjectif,aleph,adverbes,צרך,need,besoin
+37,לִרְאוֹת,לראות,lir'ot,to see,voir,verbe,aleph,verbes,ראה,to see,voir
+38,אָז,אז,az,"so, then; back then","alors, donc ; à l'époque",mot-outil,aleph,grammaire,,,
+39,כֵּן,כן,ken,sincere,sincère,adjectif,aleph,adjectifs,,,
+40,כָּאן,כאן,kan,here,ici,adverbe,aleph,adverbes,,,
+41,כֵּן,כן,ken,yes,oui,expression,aleph,salutations,,,
+42,רַק,רק,rak,only,seulement,mot-outil,aleph,grammaire,,,
+43,אוֹתוֹ,אותו,oto,him (object),lui (objet),mot-outil,aleph,grammaire,,,
+44,לָבוֹא,לבוא,lavo,to come,venir,verbe,aleph,verbes,בוא,to come,venir
+45,לָנוּ,לנו,lanu,"to us, for us","à nous, pour nous",mot-outil,aleph,grammaire,,,
+46,אוֹתְךָ / אוֹתָךְ,אותך / אותך,otcha / otach,"you (object, m. / f.)","toi (objet, m. / f.)",mot-outil,aleph,grammaire,,,
+47,יוֹתֵר,יותר,yoter,more,"plus, davantage",mot-outil,aleph,grammaire,,,
+48,בַּיִת,בית,bayit,"house, home",maison,nom,aleph,maison,בית,house,maison
+49,דָּבָר,דבר,davar,thing,chose,nom,aleph,essentiels,דבר,to speak; thing,parler ; chose
+50,עַכְשָׁיו,עכשיו,achshav,now,maintenant,adverbe,aleph,temps,,,
+51,אֶל,אל,el,"to, toward","vers, à",mot-outil,aleph,grammaire,,,
+52,זֹאת,זאת,zot,"this, it; this is (f.)","ce, ceci ; c'est (f.)",mot-outil,aleph,grammaire,,,
+53,אוֹתִי,אותי,oti,me (object),moi (objet),mot-outil,aleph,grammaire,,,
+54,לָמָּה,למה,lama,why,pourquoi,mot-outil,aleph,grammaire,,,
+55,אֶחָד,אחד,echad,one (m.),un (m.),nombre,aleph,nombres,אחד,"one, unit","un, unité"
+56,כָּךְ,כך,kach,"like this, this way","ainsi, comme ça",mot-outil,aleph,grammaire,,,
+57,לְדַבֵּר,לדבר,ledaber,to speak,parler,verbe,aleph,verbes,דבר,to speak; thing,parler ; chose
+58,מַשֶּׁהוּ,משהו,mashehu,something,quelque chose,adverbe,aleph,adverbes,,,
+59,לָתֵת,לתת,latet,to give,donner,verbe,aleph,verbes,נתן,to give,donner
+60,אוֹ,או,o,or,ou,mot-outil,aleph,grammaire,,,
+61,אֵין,אין,ein,there is not; (with לִי…) not to have,il n'y a pas ; (avec לִי…) ne pas avoir,mot-outil,aleph,grammaire,,,
+62,זוֹ,זו,zo,"this; this is (f., formal)","ce, cette ; c'est (f., soutenu)",mot-outil,aleph,grammaire,,,
+63,כְּמוֹ,כמו,kmo,"like, as",comme,mot-outil,aleph,grammaire,,,
+64,אֵיךְ,איך,eich,how,comment,mot-outil,aleph,grammaire,,,
+65,לוֹ,לו,lo,"to him, for him","à lui, pour lui",mot-outil,aleph,grammaire,,,
+66,מִי,מי,mi,who,qui,mot-outil,aleph,grammaire,,,
+67,זְמַן,זמן,zman,time (duration),temps (durée),nom,aleph,essentiels,זמן,time; to invite,temps ; inviter
+68,נָכוֹן,נכון,nachon,"right, correct, true","juste, correct, vrai",adjectif,aleph,adjectifs,כון,"to prepare, to direct; correct","préparer, diriger ; juste"
+69,לָקַחַת,לקחת,lakachat,to take,prendre,verbe,aleph,verbes,לקח,to take,prendre
+70,תּוֹדָה,תודה,toda,thank you,merci,expression,aleph,salutations,,,
+71,כַּמָּה,כמה,kama,"how much, how many",combien,mot-outil,aleph,grammaire,,,
+72,כְּדֵי,כדי,kedei,in order to,"pour, afin de",mot-outil,aleph,grammaire,,,
+73,לִקְרוֹת,לקרות,likrot,to happen,"arriver, se passer",verbe,aleph,verbes,קרה,to happen; beam,arriver ; poutre
+74,אוּלַי,אולי,ulai,maybe,peut-être,adverbe,aleph,adverbes,,,
+75,גַּם,גם,gam,"also, too",aussi,mot-outil,aleph,grammaire,,,
+76,לְהַגִּיעַ,להגיע,lehagia,to arrive,arriver,verbe,aleph,verbes,נגע,"to touch, to reach","toucher, atteindre"
+77,פַּעַם,פעם,pa'am,time (occasion); once upon a time,fois ; autrefois,nom,aleph,temps,פעם,time (occasion); to beat,fois ; battre
+78,פָּשׁוּט,פשוט,pashut,simple,simple,adjectif,aleph,adjectifs,פשט,simple; to stretch out,simple ; étendre
+79,לִמְצֹא,למצא,limtzo,to find,trouver,verbe,aleph,verbes,מצא,to find,trouver
+80,אַחֵר,אחר,acher,"other, another",autre,adjectif,aleph,adjectifs,אחר,"after, behind; other","après, derrière ; autre"
+81,אוֹתָהּ,אותה,otah,her (object),elle (objet),mot-outil,aleph,grammaire,,,
+82,עוֹד,עוד,od,"more, another",encore,mot-outil,aleph,grammaire,,,
+83,בֶּאֱמֶת,באמת,be'emet,really,vraiment,adverbe,aleph,adverbes,,,
+84,לְקַבֵּל,לקבל,lekabel,"to receive, to get",recevoir,verbe,aleph,verbes,קבל,to receive,recevoir
+85,דֶּרֶךְ,דרך,derech,"way, route",chemin,nom,aleph,transport,דרך,"path, to guide","chemin, guider"
+86,כִּי,כי,ki,because,"parce que, car",mot-outil,aleph,grammaire,,,
+87,יוֹם,יום,yom,day,jour,nom,aleph,temps,יום,day,jour
+88,לְהָבִין,להבין,lehavin,to understand,comprendre,verbe,aleph,verbes,בין,to understand; between,comprendre ; entre
+89,לְהֵרָאוֹת,להראות,lehera'ot,"to look, to seem","avoir l'air, paraître",verbe,aleph,verbes,ראה,to see,voir
+90,חָבֵר,חבר,chaver,friend; member,ami ; membre,nom,aleph,personnes,חבר,"to join, friend, society","lier, ami, société"
+91,לֶאֱהֹב,לאהב,le'ehov,"to love, to like",aimer,verbe,aleph,verbes,אהב,to love,aimer
+92,יֶלֶד,ילד,yeled,child; boy,enfant ; garçon,nom,aleph,famille,ילד,"to give birth, child","enfanter, enfant"
+93,אֲנָשִׁים,אנשים,anashim,people,"gens, personnes",nom,aleph,personnes,,,
+94,אִמָּא,אמא,ima,mom,maman,nom,aleph,famille,,,
+95,לְנַסּוֹת,לנסות,lenasot,to try,essayer,verbe,aleph,verbes,נסה,to try,essayer
+96,שֶׁלּוֹ,שלו,shelo,his,à lui,mot-outil,aleph,grammaire,,,
+97,לַחֲזֹר,לחזר,lachzor,"to return, to come back; to repeat","revenir, rentrer ; répéter",verbe,aleph,verbes,חזר,"to come back, to repeat","revenir, répéter"
+98,חַיָּב,חיב,chayav,"must, have to; owing","obligé, devoir ; redevable",adjectif,aleph,adverbes,חוב,"duty, debt","devoir, dette"
+99,כְּבָר,כבר,kvar,already,déjà,mot-outil,aleph,grammaire,,,
+100,לָשִׂים,לשים,lasim,to put,mettre,verbe,aleph,verbes,שים,"to put, to place","mettre, placer"
+101,לִשְׁמֹעַ,לשמע,lishmoa,to hear,entendre,verbe,aleph,verbes,שמע,to hear,entendre
+102,לָצֵאת,לצאת,latzet,"to go out, to leave",sortir,verbe,aleph,verbes,יצא,to go out,sortir
+103,מְאוֹד,מאוד,meod,very,très,mot-outil,aleph,grammaire,,,
+104,אַתֶּם,אתם,atem,you (m. pl.),vous (masculin pluriel),mot-outil,aleph,grammaire,,,
+105,מִישֶׁהוּ,מישהו,mishehu,someone,quelqu'un,adverbe,aleph,adverbes,,,
+106,אֵלֶּה,אלה,ele,these,"ceux-ci, ces",mot-outil,aleph,grammaire,,,
+107,חַיִּים,חיים,chayim,life,vie,nom,aleph,essentiels,חיה,to live,vivre
+108,שֵׁנִי,שני,sheni,second,deuxième,nombre,aleph,nombres,שנה,to change; year; two,changer ; année ; deux
+109,רֶגַע,רגע,rega,moment; (רֶגַע!) wait!,"instant, moment ; (רֶגַע!) attends !",nom,aleph,temps,רגע,"moment, calm","instant, calme"
+110,בִּשְׁבִיל,בשביל,bishvil,for,pour,mot-outil,aleph,grammaire,,,
+111,שָׁם,שם,sham,there,là-bas,adverbe,aleph,adverbes,,,
+112,הַרְבֵּה,הרבה,harbe,"a lot, many",beaucoup,adverbe,aleph,adverbes,רבה,"a lot, to increase","beaucoup, augmenter"
+113,לִפְנֵי,לפני,lifnei,before / in front of,avant / devant,mot-outil,aleph,grammaire,,,
+114,לָהֶם / לָהֶן,להם / להן,lahem / lahen,"to them, for them (m. / f.)","à eux, pour eux (m. / f.)",mot-outil,aleph,grammaire,,,
+115,עֲבוֹדָה,עבודה,avoda,"work, job",travail,nom,aleph,ecole,עבד,"to work, to serve","travailler, servir"
+116,עֲדַיִן,עדין,adayin,"still, yet; (with לֹא) not yet","encore, toujours ; (avec לֹא) pas encore",mot-outil,aleph,grammaire,,,
+117,אוֹתָם / אוֹתָן,אותם / אותן,otam / otan,"them (object, m. / f.)","les, eux / elles (objet)",mot-outil,aleph,grammaire,,,
+118,לְסַפֵּר,לספר,lesaper,to tell,raconter,verbe,aleph,verbes,ספר,"to count, to tell, book; to cut hair","compter, raconter, livre ; couper les cheveux"
+119,לַעֲזֹר,לעזר,la'azor,to help,aider,verbe,aleph,verbes,עזר,to help,aider
+120,בְּבַקָּשָׁה,בבקשה,bevakasha,please; you're welcome,s'il te plaît ; je t'en prie,expression,aleph,salutations,,,
+121,לַעֲבֹד,לעבד,la'avod,to work,travailler,verbe,aleph,verbes,עבד,"to work, to serve","travailler, servir"
+122,פֹּה,פה,po,here (colloq.),ici (fam.),adverbe,aleph,adverbes,,,
+123,אַבָּא,אבא,aba,dad,papa,nom,aleph,famille,,,
+124,לְהַגִּיד,להגיד,lehagid,"to say, to tell (sb)",dire (à quelqu'un),verbe,aleph,verbes,נגד,against; to tell,contre ; raconter
+125,עַצְמִי / עַצְמְךָ / עַצְמוֹ,עצמי / עצמך / עצמו,atzmi / atzmecha / atzmo,myself / yourself / himself,moi-même / toi-même / lui-même,mot-outil,aleph,grammaire,עצם,bone; oneself,os ; soi-même
+126,עַד,עד,ad,"until, up to",jusqu'à,mot-outil,aleph,grammaire,,,
+127,מַמָּשׁ,ממש,mamash,"really, truly","vraiment, réellement",adverbe,aleph,adjectifs,משש,"to feel, to touch; real","toucher, palper ; réel"
+128,אֵיפֹה,איפה,eifo,where,où,mot-outil,bet,grammaire,,,
+129,לְחַכּוֹת,לחכות,lechakot,to wait,attendre,verbe,aleph,verbes,חכה,to wait,attendre
+130,קְצָת,קצת,ktzat,"a little, a bit",un peu,adverbe,aleph,adverbes,,,
+131,לָהּ,לה,la,"to her, for her","à elle, pour elle",mot-outil,aleph,grammaire,,,
+132,גָּדוֹל,גדול,gadol,"big, large",grand,adjectif,aleph,adjectifs,גדל,"big, to grow","grand, grandir"
+133,לְהַתְחִיל,להתחיל,lehatchil,"to begin, to start",commencer,verbe,aleph,verbes,תחל,to begin,commencer
+134,חֶדֶר,חדר,cheder,room,pièce,nom,aleph,maison,חדר,"room, bedroom","pièce, chambre"
+135,לִקְרֹא,לקרא,likro,to read,lire,verbe,aleph,verbes,קרא,"to read, to call","lire, appeler"
+136,הִנֵּה,הנה,hine,"here is, here are","voici, voilà",mot-outil,aleph,grammaire,,,
+137,בָּטוּחַ,בטוח,batuach,"sure, certain; safe","sûr, certain ; sans danger",adjectif,aleph,adjectifs,בטח,"trust, security","confiance, sécurité"
+138,לְהָבִיא,להביא,lehavi,to bring,"apporter, amener",verbe,aleph,verbes,בוא,to come,venir
+139,לְהַרְגִּישׁ,להרגיש,lehargish,to feel,ressentir,verbe,aleph,verbes,רגש,feeling,sentiment
+140,אִשָּׁה,אשה,isha,wife; woman,femme ; épouse,nom,aleph,famille,,,
+141,לַעֲבֹר,לעבר,la'avor,"to pass, to cross; to move (house)","passer, traverser ; déménager",verbe,aleph,verbes,עבר,"to pass, to cross","passer, traverser"
+142,בֵּן,בן,ben,son,fils,nom,aleph,famille,,,
+143,לְהִתְכַּוֵּן,להתכון,lehitkaven,to mean; to intend,vouloir dire ; avoir l'intention de,verbe,aleph,verbes,כון,"to prepare, to direct; correct","préparer, diriger ; juste"
+144,אַף,אף,af,"no, none; even (in אַף אֶחָד, אַף פַּעַם)","aucun ; même (dans אַף אֶחָד, אַף פַּעַם)",mot-outil,aleph,grammaire,,,
+145,לְהַרְאוֹת,להראות,lehar'ot,to show,montrer,verbe,aleph,verbes,ראה,to see,voir
+146,שׁוּב,שוב,shuv,"again, once more","de nouveau, encore une fois",adverbe,aleph,adverbes,שוב,to come back,revenir
+147,הַיּוֹם,היום,hayom,today,aujourd'hui,adverbe,aleph,temps,יום,day,jour
+148,בְּדִיּוּק,בדיוק,bediyuk,exactly,exactement,adverbe,aleph,adverbes,דיק,precision,précision
+149,כֶּסֶף,כסף,kesef,money,argent,nom,aleph,argent,כסף,"silver, money",argent
+150,כֻּלָּם,כלם,kulam,"everyone, all of them","tout le monde, tous",adverbe,aleph,adverbes,כלל,"all, general","tout, général"
+151,לָכֶם / לָכֶן,לכם / לכן,lachem / lachen,"to you, for you (m. / f. pl.)","à vous, pour vous (m. / f.)",mot-outil,bet,grammaire,,,
+152,כׇּל כָּךְ,כל כך,kol kach,"so, so much","tellement, si",mot-outil,aleph,grammaire,,,
+153,אָדָם,אדם,adam,"human being, person","être humain, personne",nom,aleph,personnes,אדם,"red, earth, human","rouge, terre, humain"
+154,לְהַאֲמִין,להאמין,leha'amin,to believe,croire,verbe,aleph,verbes,אמן,"trust, faith; art, training","confiance, foi ; art, entraînement"
+155,חָדָשׁ,חדש,chadash,new,nouveau,adjectif,aleph,adjectifs,חדש,new; month,nouveau ; mois
+156,לַעֲזֹב,לעזב,la'azov,"to leave, to quit","quitter, laisser",verbe,aleph,verbes,עזב,"to leave, to abandon","quitter, abandonner"
+157,לֶאֱכֹל,לאכל,le'echol,to eat,manger,verbe,aleph,verbes,אכל,to eat,manger
+158,שָׁלוֹם,שלום,shalom,hello / goodbye,bonjour / au revoir,expression,aleph,salutations,שלם,"complete, to pay, peace","complet, payer, paix"
+159,אַחַת,אחת,achat,one (f.); one o'clock,un (f.) ; une heure,nombre,aleph,nombres,,,
+160,תָּמִיד,תמיד,tamid,always,toujours,adverbe,aleph,temps,,,
+161,שֵׁם,שם,shem,name,"nom, prénom",nom,aleph,essentiels,,,
+162,לְהַכִּיר,להכיר,lehakir,to know (sb); to get to know,"connaître (qqn), faire la connaissance",verbe,aleph,verbes,נכר,to recognize,reconnaître
+163,לְהִשָּׁאֵר,להשאר,lehisha'er,"to stay, to remain",rester,verbe,aleph,verbes,שאר,to remain,rester
+164,לְהִצְטַעֵר,להצטער,lehitzta'er,to regret; (מִצְטַעֵר) to be sorry,regretter ; (מִצְטַעֵר) être désolé,verbe,aleph,verbes,צער,young; sorrow,jeune ; chagrin
+165,אֲפִלּוּ,אפלו,afilu,even,même,mot-outil,aleph,grammaire,,,
+166,רִאשׁוֹן,ראשון,rishon,first,premier,nombre,aleph,nombres,ראש,"head, first","tête, premier"
+167,שֶׁלָּהּ,שלה,shela,hers,à elle,mot-outil,aleph,grammaire,,,
+168,מַיִם,מים,mayim,water,eau,nom,aleph,nourriture,,,
+169,לְהִכָּנֵס,להכנס,lehikanes,"to enter, to come in",entrer,verbe,aleph,verbes,כנס,"to enter, to gather","entrer, rassembler"
+170,בָּחוּר,בחור,bachur,"young man, guy","jeune homme, gars",nom,aleph,personnes,בחר,"to choose, to elect","choisir, élire"
+171,לְשַׁנּוֹת,לשנות,leshanot,"to change, to alter","changer, modifier",verbe,aleph,verbes,שנה,to change; year; two,changer ; année ; deux
+172,אֵיזֶה,איזה,eize,which (m.),quel (masculin),mot-outil,aleph,grammaire,,,
+173,בְּעָיָה,בעיה,be'aya,problem,problème,nom,aleph,essentiels,,,
+174,שָׁלוֹשׁ,שלוש,shalosh,three (f.; counting form),trois (f. ; forme pour compter),nombre,aleph,nombres,שלש,three,trois
+175,בִּגְלַל,בגלל,biglal,because of,à cause de,mot-outil,aleph,grammaire,,,
+176,קָטָן,קטן,katan,small,petit,adjectif,aleph,adjectifs,קטן,small,petit
+177,אַחֲרֵי,אחרי,acharei,after / behind,après / derrière,mot-outil,aleph,grammaire,,,
+178,מִדַּי,מדי,midai,"too, too much",trop,adverbe,aleph,adverbes,,,
+179,מוּכָן,מוכן,muchan,ready; willing to,prêt ; d'accord pour,adjectif,aleph,adverbes,כון,"to prepare, to direct; correct","préparer, diriger ; juste"
+180,בֶּטַח,בטח,betach,sure (colloq.); surely,bien sûr (familier) ; sûrement,adverbe,aleph,adverbes,בטח,"trust, security","confiance, sécurité"
+181,לְהֵעָשׂוֹת,להעשות,lehe'asot,to become; to be done,devenir ; être fait,verbe,aleph,verbes,עשה,"to do, to make",faire
+182,קָדִימָה,קדימה,kadima,forward! come on!,en avant ! allez !,adverbe,aleph,adverbes,קדם,"before, ahead","avant, en avance"
+183,לָשֶׁבֶת,לשבת,lashevet,to sit,s'asseoir,verbe,aleph,verbes,ישב,"to sit, to live (reside)","s'asseoir, habiter"
+184,וְאָז,ואז,ve'az,and then,"et puis, et alors",mot-outil,aleph,grammaire,,,
+185,לָמוּת,למות,lamut,to die,mourir,verbe,aleph,verbes,מות,to die,mourir
+186,לַעֲמֹד,לעמד,la'amod,to stand; to be located; (עַל) to insist,se tenir debout ; se trouver ; (עַל) insister,verbe,aleph,verbes,עמד,to stand,se tenir debout
+187,כְּשֶׁ־,כש,kshe-,when (prefix),"quand, lorsque (préfixe)",mot-outil,gimel,grammaire,,,
+188,מִקּוּם,מקום,mikum,location,"emplacement, localisation",nom,aleph,tech,מקם,"place, to position","lieu, placer"
+189,לִזְכֹּר,לזכר,lizkor,to remember,se souvenir,verbe,aleph,verbes,זכר,to remember; male,se souvenir ; mâle
+190,אֹכֶל,אכל,ochel,"food, meal","nourriture, repas",nom,aleph,nourriture,אכל,to eat,manger
+191,לִשְׁאֹל,לשאל,lish'ol,to ask,demander,verbe,aleph,verbes,שאל,to ask,demander
+192,אַחֲרוֹן,אחרון,acharon,last,dernier,adjectif,aleph,adjectifs,אחר,"after, behind; other","après, derrière ; autre"
+193,דֶּלֶת,דלת,delet,door,porte,nom,aleph,maison,דלת,door,porte
+194,אִתְּךָ / אִתָּךְ,אתך / אתך,itcha / itach,with you (m. / f.),avec toi (m. / f.),mot-outil,bet,grammaire,,,
+195,סֵפֶר,ספר,sefer,book,livre,nom,aleph,ecole,ספר,"to count, to tell, book; to cut hair","compter, raconter, livre ; couper les cheveux"
+196,לְהַקְשִׁיב,להקשיב,lehakshiv,to listen (attentively),écouter (attentivement),verbe,aleph,verbes,קשב,to listen,écouter
+197,אָח,אח,ach,brother,frère,nom,aleph,famille,,,
+198,שָׁעָה,שעה,sha'a,hour,heure,nom,aleph,temps,שעה,hour,heure
+199,בּוֹ,בו,bo,"in him; in it, inside",en lui ; dedans,mot-outil,aleph,grammaire,,,
+200,לִשְׁמֹר,לשמר,lishmor,to keep; to guard; to save,"garder ; protéger ; conserver, enregistrer",verbe,aleph,verbes,שמר,to keep,garder
+201,לְהַמְשִׁיךְ,להמשיך,lehamshich,to continue,continuer,verbe,aleph,verbes,משך,"to pull, to continue","tirer, continuer"
+202,אִישׁ,איש,ish,man; person,homme ; personne,nom,aleph,personnes,,,
+203,לִדְאֹג,לדאג,lidog,to worry,s'inquiéter,verbe,aleph,verbes,דאג,worry,souci
+204,רֹאשׁ,ראש,rosh,head,tête,nom,aleph,corps,ראש,"head, first","tête, premier"
+205,לְהִסְתַּכֵּל,להסתכל,lehistakel,to look,regarder,verbe,aleph,verbes,סכל,to look; foolishness,regarder ; sottise
+206,בַּת,בת,bat,daughter (child),fille (enfant),nom,aleph,famille,,,
+207,לְהַפְסִיק,להפסיק,lehafsik,to stop,arrêter,verbe,aleph,verbes,פסק,"to stop, to rule","arrêter, trancher"
+208,מָקוֹם,מקום,makom,"place, spot","endroit, place",nom,aleph,essentiels,קום,"to get up, to exist, place","se lever, exister, lieu"
+209,בֹּקֶר,בקר,boker,morning,matin,nom,aleph,temps,בקר,"morning; to visit, to inspect","matin ; visiter, contrôler"
+210,שְׁלוֹשָׁה,שלושה,shlosha,three (m.),trois (m.),nombre,aleph,nombres,,,
+211,לַיְלָה,לילה,layla,night,nuit,nom,aleph,temps,ליל,night,nuit
+212,לְחַפֵּשׂ,לחפש,lechapes,"to look for, to search",chercher,verbe,aleph,verbes,חפש,to look for; free,chercher ; libre
+213,קֶשֶׁר,קשר,kesher,"connection, contact, relationship","lien, contact, relation",nom,aleph,essentiels,קשר,"to tie, to contact","lier, contacter"
+214,עוֹלָם,עולם,olam,world,monde,nom,aleph,essentiels,עלם,"world, eternity; to disappear","monde, éternité ; disparaître"
+215,לִחְיוֹת,לחיות,lichyot,to live,vivre,verbe,aleph,verbes,חיה,to live,vivre
+216,מְכוֹנִית,מכונית,mechonit,car,voiture,nom,aleph,transport,כון,"to prepare, to direct; correct","préparer, diriger ; juste"
+217,עִנְיָן,ענין,inyan,"matter, subject; interest","affaire, sujet ; intérêt",nom,aleph,essentiels,ענה,to answer; poor,répondre ; pauvre
+218,קָשֶׁה,קשה,kashe,"hard, difficult",difficile,adjectif,aleph,adjectifs,קשה,"difficult, hard","difficile, dur"
+219,הֲכִי,הכי,hachi,the most (superlative),le plus (superlatif),mot-outil,bet,grammaire,,,
+220,אוֹתָנוּ,אותנו,otanu,us (object),nous (objet),mot-outil,bet,grammaire,,,
+221,כְּלוּם,כלום,klum,nothing,rien,adverbe,aleph,adverbes,,,
+222,לְהַצְלִיחַ,להצליח,lehatzliach,to succeed,réussir,verbe,aleph,verbes,צלח,to succeed,réussir
+223,גֶּבֶר,גבר,gever,man (adult),homme (adulte),nom,aleph,personnes,גבר,"strength, man","force, homme"
+224,כָּזֶה,כזה,kaze,like this,comme ça,mot-outil,aleph,grammaire,,,
+225,לְהִמָּצֵא,להמצא,lehimatze,to be located,se trouver (être situé),verbe,aleph,verbes,מצא,to find,trouver
+226,סוֹף,סוף,sof,end,fin,nom,aleph,essentiels,סוף,end,fin
+227,לְהִשְׁתַּמֵּשׁ,להשתמש,lehishtamesh,to use (בְּ),utiliser (בְּ),verbe,aleph,verbes,שמש,"to serve, to use; sun","servir, utiliser ; soleil"
+228,לְהִתְקַשֵּׁר,להתקשר,lehitkasher,to call (by phone),appeler (téléphoner),verbe,aleph,verbes,קשר,"to tie, to contact","lier, contacter"
+229,לְבַקֵּשׁ,לבקש,levakesh,"to ask (for a favor), to request","demander (une faveur), prier de",verbe,aleph,verbes,בקש,to ask for,demander
+230,שְׁאֵלָה,שאלה,she'ela,question,question,nom,aleph,ecole,שאל,to ask,demander
+231,חָמֵשׁ,חמש,chamesh,five (f.; counting form),cinq (f. ; forme pour compter),nombre,aleph,nombres,חמש,five; armed,cinq ; armé
+232,יָפֶה,יפה,yafe,"beautiful, pretty",beau,adjectif,aleph,adjectifs,יפה,beauty,beauté
+233,לְשַׂחֵק,לשחק,lesachek,to play,jouer,verbe,aleph,verbes,שחק,"to play, to laugh","jouer, rire"
+234,בְּלִי,בלי,bli,without,sans,mot-outil,aleph,grammaire,,,
+235,יָחִיד,יחיד,yachid,"only, sole","unique, seul",adjectif,aleph,adjectifs,יחד,"together, unique","ensemble, unique"
+236,תַּחַת,תחת,tachat,under,sous,mot-outil,aleph,grammaire,,,
+237,אִתִּי,אתי,iti,with me,avec moi,mot-outil,bet,grammaire,,,
+238,טֶלֶפוֹן,טלפון,telefon,phone,téléphone,nom,aleph,tech,,,
+239,יוֹם שֵׁנִי,יום שני,yom sheni,Monday,lundi,nom,aleph,temps,שנה,to change; year; two,changer ; année ; deux
+240,הַבָּא,הבא,haba,next,"prochain, suivant",adjectif,aleph,adjectifs,בוא,to come,venir
+241,אָמוּר,אמור,amur,supposed to,censé,adjectif,aleph,adverbes,אמר,to say,dire
+242,לִשְׁלֹחַ,לשלח,lishlo'ach,to send,envoyer,verbe,aleph,verbes,שלח,to send; table,envoyer ; table
+243,דַּי,די,dai,stop / enough,arrête / ça suffit,expression,aleph,expressions,,,
+244,כְּאִלּוּ,כאלו,ke'ilu,as if; “like” (colloq.),comme si ; « genre » (familier),mot-outil,aleph,grammaire,,,
+245,נֶחְמָד,נחמד,nechmad,"nice, kind",gentil / sympa,adjectif,aleph,adjectifs,חמד,"to desire, cute","désirer, mignon"
+246,אֶפְשָׁר,אפשר,efshar,"it’s possible, one can","c'est possible, on peut",adverbe,aleph,adverbes,,,
+247,אֱמֶת,אמת,emet,truth,vérité,nom,aleph,essentiels,אמן,"trust, faith; art, training","confiance, foi ; art, entraînement"
+248,הֵן,הן,hen,they (f.),elles,mot-outil,aleph,grammaire,,,
+249,יָד,יד,yad,hand,main,nom,aleph,corps,,,
+250,הַבַּיְתָה,הביתה,habayta,home (direction),à la maison (direction),adverbe,aleph,adverbes,,,
+251,רַע,רע,ra,bad,mauvais,adjectif,aleph,adjectifs,רעע,"bad, evil","mal, mauvais"
+252,לֵב,לב,lev,heart,cœur,nom,aleph,corps,לבב,heart,cœur
+253,לְהַשִּׂיג,להשיג,lehasig,"to obtain, to get; to reach","obtenir, atteindre",verbe,aleph,verbes,נשג,to reach,atteindre
+254,מַסְפִּיק,מספיק,maspik,"enough, sufficiently","assez, suffisamment",adverbe,aleph,adverbes,ספק,"to doubt; to supply, to suffice","douter ; fournir, suffire"
+255,בַּעַל,בעל,ba'al,"husband; (בַּעַל + noun) owner, possessor of…","mari ; (בַּעַל + nom) propriétaire, possesseur de…",nom,aleph,famille,בעל,"to own, master","posséder, maître"
+256,לָזוּז,לזוז,lazuz,to move,bouger,verbe,aleph,verbes,זוז,to move,bouger
+257,אֵלַי,אלי,elai,"to me, toward me","vers moi, à moi",mot-outil,bet,grammaire,,,
+258,שְׁנַיִם,שנים,shnayim,two (m.),deux (m.),nombre,aleph,nombres,שנה,to change; year; two,changer ; année ; deux
+259,לְעוֹלָם,לעולם,le'olam,forever; (with לֹא) never,toujours ; (avec לֹא) jamais,adverbe,aleph,adverbes,עלם,"world, eternity; to disappear","monde, éternité ; disparaître"
+260,מִשְׁפָּחָה,משפחה,mishpacha,family,famille,nom,aleph,famille,שפח,family,famille
+261,אֵינִי / אֵינְךָ / אֵינוֹ,איני / אינך / אינו,eini / eincha / eino,"not (I / you / he; negation of the present, formal)","ne… pas (je / tu / il ; négation du présent, soutenu)",mot-outil,gimel,grammaire,,,
+262,לִקְנוֹת,לקנות,liknot,to buy,acheter,verbe,aleph,verbes,קנה,to buy,acheter
+263,לִבְדֹּק,לבדק,livdok,to check / to examine,vérifier / examiner,verbe,aleph,verbes,בדק,"to check, to examine","vérifier, examiner"
+264,כַּמּוּבָן,כמובן,kamuvan,"of course, obviously","bien sûr, évidemment",adverbe,aleph,adverbes,בין,to understand; between,comprendre ; entre
+265,לִישֹׁן,לישן,lishon,to sleep,dormir,verbe,aleph,verbes,ישן,to sleep; old,dormir ; vieux
+266,לַהֲפֹךְ,להפך,lahafoch,to become (לְ); to turn over,devenir (לְ) ; retourner,verbe,aleph,verbes,הפך,"to turn over, to change","retourner, changer"
+267,לְהִצְטָרֵךְ,להצטרך,lehitztarech,to need,avoir besoin,verbe,aleph,verbes,צרך,need,besoin
+268,לָרֶדֶת,לרדת,laredet,"to go down, to get off",descendre,verbe,aleph,verbes,ירד,to go down,descendre
+269,לְהַשְׁאִיר,להשאיר,lehash'ir,to leave (behind),laisser,verbe,aleph,verbes,שאר,to remain,rester
+270,מַצָּב,מצב,matzav,"situation, state","situation, état",nom,aleph,essentiels,נצב,to stand; situation,se tenir ; situation
+271,מֵעוֹלָם,מעולם,me'olam,"never (in the past), ever",jamais (dans le passé),adverbe,aleph,adverbes,עלם,"world, eternity; to disappear","monde, éternité ; disparaître"
+272,לִשְׁכֹּחַ,לשכח,lishko'ach,to forget,oublier,verbe,aleph,verbes,שכח,to forget,oublier
+273,לְקַוּוֹת,לקוות,lekavot,to hope,espérer,verbe,aleph,verbes,קוה,to hope,espérer
+274,וְאַתָּה?,ואתה?,ve'ata,and you?,et toi ?,expression,aleph,expressions,,,
+275,בִּי,בי,bi,in me,en moi,mot-outil,bet,grammaire,,,
+276,סְלִיחָה,סליחה,slicha,"sorry, excuse me","pardon, excusez-moi",expression,aleph,salutations,,,
+277,קָפֶה,קפה,kafe,coffee,café,nom,aleph,nourriture,,,
+278,הַלַּיְלָה,הלילה,halayla,tonight,cette nuit ; ce soir,adverbe,aleph,temps,,,
+279,לַעֲצֹר,לעצר,la'atzor,to stop,"arrêter, s'arrêter",verbe,aleph,verbes,עצר,to stop,arrêter
+280,מֵאָה,מאה,meah,one hundred,cent,nombre,aleph,nombres,מאה,hundred,cent
+281,יוֹם רִאשׁוֹן,יום ראשון,yom rishon,Sunday,dimanche,nom,aleph,temps,ראש,"head, first","tête, premier"
+282,לָבָן,לבן,lavan,white,blanc,adjectif,aleph,couleurs,לבן,white,blanc
+283,כְּדַאי,כדאי,kedai,"it’s worth it, it’s a good idea to","ça vaut la peine, mieux vaut",adverbe,aleph,adverbes,,,
+284,לִפְגֹּשׁ,לפגש,lifgosh,to meet,rencontrer,verbe,aleph,verbes,פגש,to meet,rencontrer
+285,אָחִי,אחי,achi,bro / dude (way of addressing a friend),mon frère / mec (façon d'interpeller un ami),expression,aleph,expressions,,,
+286,לְגַלּוֹת,לגלות,legalot,to discover,découvrir,verbe,aleph,verbes,גלה,to discover; to reveal,découvrir ; révéler
+287,מִמֶּנִּי,ממני,mimeni,from me,de moi,mot-outil,bet,grammaire,,,
+288,לִתְפֹּס,לתפס,litfos,"to catch, to grab; to occupy (a seat)","attraper, saisir ; occuper (une place)",verbe,aleph,verbes,תפס,to grab,saisir
+289,מִשְׂרָד,משרד,misrad,office,bureau,nom,aleph,lieux,שרד,to survive; office,survivre ; bureau
+290,לְהַחֲזִיק,להחזיק,lehachzik,to hold,tenir,verbe,aleph,verbes,חזק,strong,fort
+291,לְהַנִּיחַ,להניח,lehani'ach,to put down; to assume,poser ; supposer,verbe,aleph,verbes,נוח,"rest, comfort","repos, confort"
+292,סִבָּה,סבה,siba,"reason, cause","raison, cause",nom,aleph,essentiels,סבב,"to turn, around","tourner, autour"
+293,לְהוֹצִיא,להוציא,lehotzi,to take out; to spend,"sortir (qqch), dépenser",verbe,aleph,verbes,יצא,to go out,sortir
+294,לְסַיֵּם,לסים,lesayem,to finish,terminer,verbe,aleph,verbes,סים,to finish,finir
+295,לִכְתֹּב,לכתב,lichtov,to write,écrire,verbe,aleph,verbes,כתב,to write,écrire
+296,תְּמוּנָה,תמונה,tmuna,"picture, photo; painting","photo ; image, tableau",nom,aleph,tech,,,
+297,אִכְפַּת,אכפת,ichpat,"(with לִי…) to care about, to mind","(avec לִי…) tenir à, s'en soucier",mot-outil,bet,grammaire,,,
+298,לִנְסֹעַ,לנסע,linso'a,"to travel, to drive",voyager,verbe,aleph,verbes,נסע,to travel,voyager
+299,אֲמִתִּי,אמתי,amiti,"real, genuine","vrai, authentique",adjectif,aleph,adjectifs,אמן,"trust, faith; art, training","confiance, foi ; art, entraînement"
+300,לְאַבֵּד,לאבד,le'abed,to lose,perdre,verbe,aleph,verbes,אבד,to lose,perdre
+301,בְּךָ / בָּךְ,בך / בך,becha / bach,in you (m. / f.),en toi (m. / f.),mot-outil,bet,grammaire,,,
+302,מִקְרֶה,מקרה,mikre,case; coincidence,cas ; hasard,nom,aleph,essentiels,קרה,to happen; beam,arriver ; poutre
+303,אֶלֶף,אלף,elef,one thousand,mille,nombre,aleph,nombres,אלף,"thousand; to tame, champion","mille ; dompter, champion"
+304,חָשׁוּב,חשוב,chashuv,important,important,adjectif,aleph,adjectifs,חשב,"to think, to calculate","penser, calculer"
+305,קָרוֹב,קרוב,karov,"near, close",proche,adjectif,aleph,adjectifs,קרב,near; fight,proche ; combat
+306,סִפּוּר,ספור,sipur,"story, tale","histoire, récit",nom,aleph,essentiels,ספר,"to count, to tell, book; to cut hair","compter, raconter, livre ; couper les cheveux"
+307,שְׁתַּיִם,שתים,shtayim,two (f.; counting form),deux (f. ; forme pour compter),nombre,aleph,nombres,,,
+308,אֲרוּחָה,ארוחה,arucha,meal,repas,nom,aleph,nourriture,,,
+309,שָׁחוֹר,שחור,shachor,black,noir,adjectif,aleph,couleurs,שחר,black; dawn,noir ; aube
+310,לִגְרֹם,לגרם,ligrom,to cause,"causer, provoquer",verbe,aleph,verbes,גרם,"to cause, to bring about","causer, provoquer"
+311,דֵּעָה,דעה,de'a,opinion,"opinion, avis",nom,aleph,essentiels,ידע,to know,savoir
+312,עֲבוּר,עבור,avur,for (formal),pour (soutenu),mot-outil,bet,grammaire,,,
+313,בָּהּ,בה,ba,"in her; in it, inside",en elle ; dedans,mot-outil,aleph,grammaire,,,
+314,לְשַׁלֵּם,לשלם,leshalem,to pay,payer,verbe,aleph,verbes,שלם,"complete, to pay, peace","complet, payer, paix"
+315,עַל יְדֵי,על ידי,al yedei,by (agent of a passive),par (complément d'agent),mot-outil,gimel,grammaire,,,
+316,לְטַפֵּל,לטפל,letapel,"to take care of, to treat","s'occuper de, soigner",verbe,aleph,verbes,טפל,to take care of,s'occuper de
+317,מוּזָר,מוזר,muzar,"strange, odd",étrange,adjectif,aleph,adjectifs,זור,foreign,étranger
+318,הַאִם,האם,ha'im,whether; question particle (formal),est-ce que (soutenu),mot-outil,aleph,grammaire,,,
+319,מָחָר,מחר,machar,tomorrow,demain,adverbe,aleph,temps,,,
+320,מָתַי,מתי,matai,when,quand,mot-outil,bet,grammaire,,,
+321,בִּזְמַן,בזמן,bizman,on time; while,à l'heure ; pendant (que),adverbe,aleph,adverbes,זמן,time; to invite,temps ; inviter
+322,צַד,צד,tzad,side,côté,nom,aleph,essentiels,צדד,side,côté
+323,עִיר,עיר,ir,city,ville,nom,aleph,lieux,עיר,city,ville
+324,לְאָן,לאן,le'an,where (to where),où (vers où),mot-outil,gimel,grammaire,,,
+325,אִתּוֹ,אתו,ito,with him,avec lui,mot-outil,bet,grammaire,,,
+326,לִשְׁתּוֹת,לשתות,lishtot,to drink,boire,verbe,aleph,verbes,שתה,to drink,boire
+327,אַרְבַּע,ארבע,arba,four (f.; counting form),quatre (f. ; forme pour compter),nombre,aleph,nombres,רבע,"four, square","quatre, carré"
+328,כֶּלֶב,כלב,kelev,dog,chien,nom,aleph,animaux,כלב,dog,chien
+329,לְהַבְטִיחַ,להבטיח,lehavti'ach,to promise; to assure,promettre ; assurer,verbe,aleph,verbes,בטח,"trust, security","confiance, sécurité"
+330,סֶרֶט,סרט,seret,"movie, film",film,nom,aleph,tech,סרט,"film, ribbon","film, ruban"
+331,רַעְיוֹן,רעיון,ra'ayon,idea,idée,nom,aleph,essentiels,רעה,to graze; friend; idea,paître ; ami ; idée
+332,שֵׁשׁ,שש,shesh,six (f.; counting form),six (f. ; forme pour compter),nombre,aleph,nombres,,,
+333,בִּכְלָל,בכלל,bichlal,at all,du tout,mot-outil,bet,grammaire,,,
+334,שָׁבוּעַ,שבוע,shavua,week,semaine,nom,aleph,temps,שבע,seven; week,sept ; semaine
+335,לְגַבֵּי,לגבי,legabei,"regarding, about","concernant, à propos de",mot-outil,bet,grammaire,,,
+336,בֵּין,בין,bein,between,entre,mot-outil,aleph,grammaire,,,
+337,לַעֲלוֹת,לעלות,la'alot,"to go up, to climb",monter,verbe,aleph,verbes,עלה,to go up,monter
+338,כֹּחַ,כח,ko'ach,"strength, energy","force, énergie",nom,aleph,essentiels,כחח,"strength, energy","force, énergie"
+339,אֲרוּחַת עֶרֶב,ארוחת ערב,aruchat erev,dinner,dîner,nom,aleph,nourriture,ארח,to host; meal,accueillir ; repas
+340,עַיִן,עין,ayin,eye,œil,nom,aleph,corps,עין,eye; spring; to examine,œil ; source ; examiner
+341,אֲרוּחַת בֹּקֶר,ארוחת בקר,aruchat boker,breakfast,petit-déjeuner,nom,aleph,nourriture,ארח,to host; meal,accueillir ; repas
+342,לִפְגֹּעַ,לפגע,lifgo'a,to hurt; to hit; to harm,"blesser, toucher ; heurter",verbe,aleph,verbes,פגע,"to hurt, to hit","blesser, atteindre"
+343,יִשְׂרָאֵל,ישראל,yisrael,Israel,Israël,nom,aleph,geographie,,,
+344,עֶשֶׂר,עשר,eser,ten (f.; counting form),dix (f. ; forme pour compter),nombre,aleph,nombres,עשר,ten; wealth,dix ; richesse
+345,כֻּלָּנוּ,כלנו,kulanu,all of us,nous tous,mot-outil,bet,grammaire,,,
+346,עֶרֶב,ערב,erev,evening,soir,nom,aleph,temps,ערב,evening; to guarantee; to mix,soir ; garantir ; mélanger
+347,לִלְמֹד,ללמד,lilmod,"to learn, to study",apprendre,verbe,aleph,verbes,למד,to learn,apprendre
+348,לִפְתֹּחַ,לפתח,liftoach,to open,ouvrir,verbe,aleph,verbes,פתח,"to open, to develop","ouvrir, développer"
+349,מַשְׁקֶה,משקה,mashke,drink,boisson,nom,aleph,nourriture,שקה,"to give a drink, water; drink","abreuver, boisson"
+350,לְכַוֵּן,לכון,lechaven,"to aim; to set, to adjust; to mean (לְ)",viser ; régler ; vouloir dire (לְ),verbe,aleph,verbes,כון,"to prepare, to direct; correct","préparer, diriger ; juste"
+351,תִּינוֹק,תינוק,tinok,baby,bébé,nom,aleph,famille,ינק,to suckle,téter
+352,יָקָר,יקר,yakar,expensive,cher,adjectif,aleph,adjectifs,יקר,"expensive, precious","cher, précieux"
+353,בִּמְקוֹם,במקום,bimkom,instead of,"au lieu de, à la place de",mot-outil,aleph,grammaire,,,
+354,בָּרוּר,ברור,barur,clear,clair,adjectif,aleph,adjectifs,ברר,"clear; to choose, to sort","clair ; choisir, trier"
+355,קַל,קל,kal,easy,facile,adjectif,aleph,adjectifs,קלל,"light, easy; to curse","léger, facile ; maudire"
+356,סוּג,סוג,sug,"kind, type","sorte, type",nom,aleph,essentiels,סוג,"type, category; to retreat","type, catégorie ; reculer"
+357,חֹדֶשׁ,חדש,chodesh,month,mois,nom,aleph,temps,חדש,new; month,nouveau ; mois
+358,מִמְּךָ / מִמֵּךְ,ממך / ממך,mimcha / mimech,from you (m. / f.),de toi (m. / f.),mot-outil,bet,grammaire,,,
+359,מַזָּל,מזל,mazal,luck,chance,nom,aleph,essentiels,מזל,"luck, fate","chance, destin"
+360,לִבְחֹר,לבחר,livchor,to choose,choisir,verbe,aleph,verbes,בחר,"to choose, to elect","choisir, élire"
+361,פָּנִים,פנים,panim,face,visage,nom,aleph,corps,פנה,"to turn, to free up; face","tourner, se libérer ; visage"
+362,עֵסֶק,עסק,esek,"business, enterprise","affaire, entreprise, commerce",nom,aleph,argent,עסק,"to deal with, business","s'occuper, affaire"
+363,כִּמְעַט,כמעט,kim'at,almost,presque,adverbe,aleph,adverbes,,,
+364,כַּנִּרְאֶה,כנראה,kanir'e,"apparently, probably","probablement, apparemment",adverbe,aleph,adverbes,,,
+365,דִּירָה,דירה,dira,apartment,appartement,nom,aleph,maison,דור,to live (reside); generation,habiter ; génération
+366,שְׁנִיָּה,שניה,shniya,second; (colloq.) just a second!,seconde ; (fam.) une seconde !,nom,aleph,temps,,,
+367,לְהַדְרִיךְ,להדריך,lehadrich,"to guide, to lead","guider, encadrer",verbe,aleph,verbes,דרך,"path, to guide","chemin, guider"
+368,נוֹסָף,נוסף,nosaf,"additional, extra",supplémentaire,adjectif,aleph,adjectifs,יסף,to add,ajouter
+369,מִטָּה,מטה,mita,bed,lit,nom,aleph,maison,נטה,to lean; bed,pencher ; lit
+370,מַפְתֵּחַ,מפתח,mafteach,key,clé,nom,aleph,maison,פתח,"to open, to develop","ouvrir, développer"
+371,לִשְׂמֹחַ,לשמח,lismoach,to be glad; (אֶשְׂמַח) gladly,se réjouir ; (אֶשְׂמַח) avec plaisir,verbe,aleph,verbes,שמח,joy,joie
+372,לִצְחֹק,לצחק,litzchok,to laugh,rire,verbe,aleph,verbes,צחק,to laugh,rire
+373,לְהַחְזִיר,להחזיר,lehachzir,"to return, to give back","rendre, retourner",verbe,aleph,verbes,חזר,"to come back, to repeat","revenir, répéter"
+374,לְמַעֲשֶׂה,למעשה,lema'ase,"actually, in practice","en fait, en pratique",adverbe,aleph,adverbes,עשה,"to do, to make",faire
+375,לְהוֹדוֹת,להודות,lehodot,to thank; to admit (בְּ),"remercier ; avouer, admettre (בְּ)",verbe,aleph,verbes,ידה,"to thank, to confess","remercier, avouer"
+376,לָגוּר,לגור,lagur,"to live, to reside",habiter,verbe,aleph,verbes,גור,to live (reside),habiter
+377,גָּרוּעַ,גרוע,garu'a,"bad, terrible","mauvais, nul",adjectif,aleph,adjectifs,גרע,"to reduce, to subtract; worse","diminuer, retrancher ; pire"
+378,כּוֹס,כוס,kos,glass,verre,nom,aleph,nourriture,,,
+379,לְהַכְנִיס,להכניס,lehachnis,"to bring in, to put in","faire entrer, mettre dedans",verbe,aleph,verbes,כנס,"to enter, to gather","entrer, rassembler"
+380,לְבַד,לבד,levad,"alone, by oneself","seul, tout seul",adverbe,aleph,adverbes,,,
+381,מְאֻחָר,מאחר,me'uchar,late,tard,adverbe,aleph,temps,אחר,"after, behind; other","après, derrière ; autre"
+382,כָּבוֹד,כבוד,kavod,"honor, respect","honneur, respect",nom,aleph,essentiels,כבד,heavy; honor; liver,lourd ; honneur ; foie
+383,תׇּכְנִית,תכנית,tochnit,"plan, program; show","plan, programme ; émission",nom,aleph,essentiels,תכן,"to plan, content","planifier, contenu"
+384,נוּ,נו,nu,so? / come on (to hurry someone),alors ? / allez (pour presser quelqu'un),expression,aleph,expressions,,,
+385,לְשַׁקֵּר,לשקר,leshaker,to lie,mentir,verbe,aleph,verbes,שקר,lie,mensonge
+386,דַּקָּה,דקה,daka,minute,minute,nom,aleph,temps,דקק,"thin, fine; minute","fin, mince ; minute"
+387,הַחוּצָה,החוצה,hachutza,outside (direction),dehors (direction),adverbe,aleph,adverbes,חוץ,outside,dehors
+388,מֵאָז,מאז,me'az,since; since then,depuis ; depuis lors,mot-outil,aleph,grammaire,,,
+389,לְגַמְרֵי,לגמרי,legamrei,"completely, totally","complètement, tout à fait",adverbe,aleph,adverbes,גמר,to finish,finir
+390,לַעֲנוֹת,לענות,la'anot,to answer,répondre,verbe,aleph,verbes,ענה,to answer; poor,répondre ; pauvre
+391,לִבְרֹחַ,לברח,livro'ach,"to flee, to run away","fuir, s'enfuir",verbe,aleph,verbes,ברח,to flee,fuir
+392,אֲנִי לֹא יוֹדֵעַ,אני לא יודע,ani lo yode'a,I don't know,je ne sais pas,expression,aleph,expressions,,,
+393,לְהוֹרִיד,להוריד,lehorid,"to take down, to lower; to remove; to download","descendre (qqch), baisser ; enlever ; télécharger",verbe,aleph,verbes,ירד,to go down,descendre
+394,בֵּיצָה,ביצה,beitza,egg,œuf,nom,aleph,nourriture,ביץ,egg,œuf
+395,תִּיק,תיק,tik,bag,sac,nom,aleph,vetements,,,
+396,לִהְיוֹת מְסֻגָּל,להיות מסגל,lihyot mesugal,to be capable,être capable,verbe,aleph,verbes,היה,to be,être
+397,מַעֲרֶכֶת,מערכת,ma'arechet,system,système,nom,aleph,ecole,ערך,"to arrange, to estimate, value","disposer, estimer, valeur"
+398,אָב,אב,av,father (formal),père (soutenu),nom,aleph,personnes,,,
+399,שֻׁלְחָן,שלחן,shulchan,table,table,nom,aleph,maison,שלח,to send; table,envoyer ; table
+400,בַּחֲזָרָה,בחזרה,bachazara,"back, in return","en retour, de retour",adverbe,aleph,adverbes,חזר,"to come back, to repeat","revenir, répéter"
+401,מִלָּה,מלה,mila,word,mot,nom,aleph,ecole,מלל,speech,parole
+402,לִצְפּוֹת,לצפות,litzpot,to watch (a screen); to expect,regarder (un écran) ; s'attendre à,verbe,aleph,verbes,צפה,"to watch, to foresee; to cover","regarder, prévoir ; recouvrir"
+403,לְהָעִיר,להעיר,lehair,to wake (sb) up; to remark,réveiller ; faire une remarque,verbe,aleph,verbes,עור,skin; to awaken; blind,peau ; éveiller ; aveugle
+404,לַחֲלוֹת,לחלות,lachalot,to fall ill,tomber malade,verbe,aleph,verbes,חלה,illness,maladie
+405,רְחוֹב,רחוב,rechov,street,rue,nom,aleph,lieux,רחב,wide,large
+406,לְהַעֲבִיר,להעביר,leha'avir,"to transfer, to pass (sth)","transférer, passer (qqch)",verbe,aleph,verbes,עבר,"to pass, to cross","passer, traverser"
+407,חָזָק,חזק,chazak,strong,fort,adjectif,aleph,adjectifs,חזק,strong,fort
+408,בְּהֶחְלֵט,בהחלט,behechlet,"definitely, absolutely","absolument, tout à fait",adverbe,aleph,adverbes,חלט,to decide,décider
+409,לְפָחוֹת,לפחות,lefachot,at least,au moins,adverbe,aleph,adverbes,פחת,"to decrease, diminish; less","diminuer, moins"
+410,צָעִיר,צעיר,tza'ir,young,jeune,adjectif,aleph,adjectifs,צער,young; sorrow,jeune ; chagrin
+411,מַדְהִים,מדהים,madhim,"amazing, awesome","incroyable, génial",adjectif,aleph,adjectifs,דהם,"to astound, to amaze","stupéfier, étonner"
+412,בְּמֶשֶׁךְ,במשך,bemeshech,"during, for (a period of time)","pendant, au cours de",mot-outil,aleph,grammaire,,,
+413,אִתָּנוּ,אתנו,itanu,with us,avec nous,mot-outil,gimel,grammaire,,,
+414,אֵיזוֹ,איזו,eizo,which (f.),quelle (féminin),mot-outil,bet,grammaire,,,
+415,יַחַד,יחד,yachad,together,ensemble,adverbe,aleph,adverbes,יחד,"together, unique","ensemble, unique"
+416,חֵצִי,חצי,chetzi,half,moitié,nombre,aleph,nombres,חצה,"half, to cross","moitié, traverser"
+417,מִסְפָּר,מספר,mispar,number,"nombre, numéro",nom,aleph,essentiels,ספר,"to count, to tell, book; to cut hair","compter, raconter, livre ; couper les cheveux"
+418,לְהִגָּמֵר,להגמר,lehigamer,"to run out, to finish; to be used up (nothing left)",se terminer ; s'épuiser (ne plus y en avoir),verbe,aleph,verbes,גמר,to finish,finir
+419,בַּחוּץ,בחוץ,bachutz,outside,dehors,adverbe,aleph,adverbes,חוץ,outside,dehors
+420,כְּלוֹמַר,כלומר,klomar,"that is, i.e.",c'est-à-dire,mot-outil,bet,grammaire,,,
+421,אֶתְמוֹל,אתמול,etmol,yesterday,hier,adverbe,aleph,temps,,,
+422,לְהִשָּׁמַע,להשמע,lehishama,"to sound, to seem (by ear); to be heard","sembler, avoir l'air (à l'oreille) ; être entendu",verbe,aleph,verbes,שמע,to hear,entendre
+423,לְהָכִין,להכין,lehachin,to prepare,préparer,verbe,aleph,verbes,כון,"to prepare, to direct; correct","préparer, diriger ; juste"
+424,הָעֶרֶב,הערב,haerev,"this evening, tonight",ce soir,adverbe,aleph,temps,,,
+425,אָדוֹן,אדון,adon,"mister, sir; master",monsieur ; maître,nom,aleph,personnes,,,
+426,לִפְנוֹת,לפנות,lifnot,"to turn; to turn to, to address",tourner ; s'adresser à,verbe,aleph,verbes,פנה,"to turn, to free up; face","tourner, se libérer ; visage"
+427,בָּשָׂר,בשר,basar,meat,viande,nom,aleph,nourriture,בשר,meat,viande
+428,רוֹפֵא,רופא,rofe,doctor,médecin,nom,aleph,metiers,רפא,to heal,soigner
+429,לְהַצִּיעַ,להציע,lehatzi'a,"to offer, to suggest",proposer,verbe,aleph,verbes,יצע,to propose; to spread out,proposer ; étendre
+430,בְּיוֹתֵר,ביותר,beyoter,"most, extremely (formal)","le plus, extrêmement (soutenu)",mot-outil,gimel,grammaire,,,
+431,לְהַסְכִּים,להסכים,lehaskim,"to agree, to accept","être d'accord, accepter",verbe,aleph,verbes,סכם,"agreement, total","accord, total"
+432,שִׂיחָה,שיחה,sicha,conversation; call,conversation ; appel,nom,aleph,essentiels,שיח,to converse,converser
+433,לְמַעְלָה,למעלה,lemala,"upstairs, up; upward",en haut ; vers le haut,adverbe,aleph,adverbes,עלה,to go up,monter
+434,מִשְׁפָּט,משפט,mishpat,"sentence; trial, judgment","phrase ; procès, jugement",nom,aleph,ecole,שפט,to judge,juger
+435,גְּבֶרֶת,גברת,geveret,"ma’am, lady","madame, dame",nom,aleph,personnes,גבר,"strength, man","force, homme"
+436,בֵּית סֵפֶר,בית ספר,beit sefer,school,école,nom,aleph,lieux,בית,house,maison
+437,כָּמוֹנִי / כָּמוֹךָ,כמוני / כמוך,kamoni / kamocha,like me / like you,comme moi / comme toi,mot-outil,bet,grammaire,,,
+438,אָדוֹם,אדום,adom,red,rouge,adjectif,aleph,couleurs,אדם,"red, earth, human","rouge, terre, humain"
+439,אַהֲבָה,אהבה,ahava,love,amour,nom,aleph,emotions,אהב,to love,aimer
+440,אֵלֶיךָ / אֵלַיִךְ,אליך / אליך,elecha / elayich,"to you, toward you (m. / f.)","vers toi, à toi (m. / f.)",mot-outil,bet,grammaire,,,
+441,מָלֵא,מלא,male,full,plein,adjectif,aleph,adjectifs,מלא,"full, to fill","plein, remplir"
+442,חֲדָשׁוֹת,חדשות,chadashot,news,"nouvelles, informations (le journal)",nom,aleph,essentiels,חדש,new; month,nouveau ; mois
+443,לְמַטָּה,למטה,lemata,"downstairs, down; downward",en bas ; vers le bas,adverbe,aleph,adverbes,נטה,to lean; bed,pencher ; lit
+444,מַחְשֵׁב,מחשב,machshev,computer,ordinateur,nom,aleph,maison,חשב,"to think, to calculate","penser, calculer"
+445,קוֹדֵם,קודם,kodem,previous,précédent,adjectif,aleph,adjectifs,קדם,"before, ahead","avant, en avance"
+446,קוֹל,קול,kol,voice; sound,voix ; son,nom,aleph,essentiels,קול,voice,voix
+447,לְהָגֵן,להגן,lehagen,to protect,protéger,verbe,aleph,verbes,גנן,garden; to protect,jardin ; protéger
+448,לְהַזְמִין,להזמין,lehazmin,"to invite; to order, to book","inviter ; commander, réserver",verbe,aleph,verbes,זמן,time; to invite,temps ; inviter
+449,דָּג,דג,dag,fish,poisson,nom,aleph,nourriture,דוג,"fish, fishing","poisson, pêche"
+450,לְפַחֵד,לפחד,lefached,to be afraid,avoir peur,verbe,aleph,verbes,פחד,fear,peur
+451,מֻשָּׂג,משג,musag,"concept, notion","idée, notion",nom,aleph,essentiels,נשג,to reach,atteindre
+452,לְהַחְלִיט,להחליט,lehachlit,to decide,décider,verbe,aleph,verbes,חלט,to decide,décider
+453,מָתוֹק,מתוק,matok,sweet,sucré,adjectif,aleph,adjectifs,מתק,sweet,"doux, sucré"
+454,לַהֲרֹג,להרג,laharog,to kill,tuer,verbe,bet,verbes,הרג,to kill,tuer
+455,מְסִבָּה,מסבה,mesiba,party,"fête, soirée",nom,aleph,essentiels,סבב,"to turn, around","tourner, autour"
+456,אוֹהֵב,אוהב,ohev,"loves, who loves (m.)","aime, qui aime (m.)",adjectif,aleph,emotions,אהב,to love,aimer
+457,הִזְדַּמְּנוּת,הזדמנות,hizdamnut,"opportunity, chance","occasion, chance",nom,aleph,essentiels,זמן,time; to invite,temps ; inviter
+458,לָרוּץ,לרוץ,laruts,to run,courir,verbe,bet,verbes,רוץ,to run,courir
+459,אֶלָּא,אלא,ela,"but (rather), except","mais (plutôt), sauf",mot-outil,aleph,grammaire,,,
+460,הוֹדָעָה,הודעה,hoda'a,message; announcement,message ; annonce,nom,aleph,tech,ידע,to know,savoir
+461,מׇחֳרָתַיִם,מחרתים,mochoratayim,the day after tomorrow,après-demain,adverbe,aleph,temps,,,
+462,יָם,ים,yam,sea,mer,nom,aleph,nature,,,
+463,כַּרְטִיס,כרטיס,kartis,ticket; card,"billet, ticket ; carte",nom,aleph,transport,,,
+464,בִּלְתִּי,בלתי,bilti,"un-, non- (before an adjective)","in-, non- (devant un adjectif)",mot-outil,gimel,grammaire,,,
+465,לִזְרֹק,לזרק,lizrok,"to throw, to throw away","jeter, lancer",verbe,bet,verbes,זרק,"to throw, to inject","jeter, injecter"
+466,עֲשָׂרָה,עשרה,asara,ten (m.),dix (m.),nombre,aleph,nombres,,,
+467,לְהַרְגִּיעַ,להרגיע,lehargi'a,"to calm down, to reassure","calmer, rassurer",verbe,bet,verbes,רגע,"moment, calm","instant, calme"
+468,יַיִן,יין,yayin,wine,vin,nom,aleph,nourriture,,,
+469,לְאַשֵּׁר,לאשר,le'asher,to confirm; to approve,confirmer ; approuver,verbe,bet,verbes,אשר,happiness; to confirm,bonheur ; confirmer
+470,בְּיַחַד,ביחד,beyachad,together (colloq.),ensemble (fam.),adverbe,aleph,adverbes,יחד,"together, unique","ensemble, unique"
+471,לְהַצִּיל,להציל,lehatzil,"to save, to rescue",sauver,verbe,bet,verbes,נצל,to save,sauver
+472,בְּאֹפֶן,באפן,be'ofen,"in a ... manner, in a ... way","de manière, d'une façon",mot-outil,aleph,grammaire,,,
+473,אַרְבָּעָה,ארבעה,arba'a,four (m.),quatre (m.),nombre,aleph,nombres,,,
+474,סִכּוּי,סכוי,sikui,"chance, likelihood","chance, probabilité",nom,aleph,essentiels,סכה,to hope; chance,espérer ; chance
+475,לִצְדֹּק,לצדק,litzdok,to be right,avoir raison,verbe,bet,verbes,צדק,justice,justice
+476,אֵלָיו,אליו,elav,"to him, toward him","vers lui, à lui",mot-outil,bet,grammaire,,,
+477,לִפְעָמִים,לפעמים,lif'amim,sometimes,parfois,adverbe,aleph,temps,פעם,time (occasion); to beat,fois ; battre
+478,לָכֵן,לכן,lachen,"so, therefore","donc, c'est pourquoi",mot-outil,bet,grammaire,,,
+479,לְבַלּוֹת,לבלות,levalot,to spend time; to have fun (go out),"passer du temps, s'amuser (sortir)",verbe,bet,verbes,בלה,to wear out; to spend time,user ; passer du temps
+480,לַהֲרֹס,להרס,laharos,to destroy,détruire,verbe,bet,verbes,הרס,to destroy,détruire
+481,בִּפְנִים,בפנים,bifnim,inside,"dedans, à l'intérieur",adverbe,aleph,adverbes,פנה,"to turn, to free up; face","tourner, se libérer ; visage"
+482,נוֹרָא,נורא,nora,terrible / awful,terrible / affreux,adjectif,aleph,adjectifs,ירא,"fear, dread","crainte, peur"
+483,בְּתוֹךְ,בתוך,betoch,"inside, in","à l'intérieur de, dans",mot-outil,bet,grammaire,,,
+484,מְטֹרָף,מטרף,metoraf,"crazy, nuts","fou, dingue",adjectif,aleph,adjectifs,טרף,"to tear, crazy","déchirer, fou"
+485,אִתָּהּ,אתה,ita,with her,avec elle,mot-outil,bet,grammaire,,,
+486,רֶגֶל,רגל,regel,"leg, foot",jambe,nom,aleph,corps,רגל,"foot, habit","pied, habitude"
+487,לְהֵעָלֵם,להעלם,lehe'alem,to disappear,disparaître,verbe,bet,verbes,עלם,"world, eternity; to disappear","monde, éternité ; disparaître"
+488,לִמְכֹּר,למכר,limkor,to sell,vendre,verbe,bet,verbes,מכר,to sell,vendre
+489,מַה נִּשְׁמַע,מה נשמע,ma nishma,what's up?,quoi de neuf ?,expression,aleph,expressions,,,
+490,תּוֹדָה רַבָּה,תודה רבה,toda raba,thank you very much,merci beaucoup,expression,aleph,salutations,,,
+491,מַה קּוֹרֶה,מה קורה,ma kore,what's going on?,qu'est-ce qui se passe ?,expression,aleph,expressions,,,
+492,לְהִפָּגֵשׁ,להפגש,lehipagesh,"to meet up, to meet","se retrouver, se rencontrer",verbe,bet,verbes,פגש,to meet,rencontrer
+493,אוֹר,אור,or,light,lumière,nom,aleph,essentiels,אור,light,lumière
+494,מִמֶּנּוּ,ממנו,mimenu,from him; (than) him,de lui ; (que) lui,mot-outil,bet,grammaire,,,
+495,נֶהְדָּר,נהדר,nehedar,"wonderful, great",merveilleux,adjectif,aleph,adjectifs,הדר,splendor; edition,splendeur ; édition
+496,מְיֻחָד,מיחד,meyuchad,special,spécial,adjectif,aleph,adjectifs,יחד,"together, unique","ensemble, unique"
+497,שֶׁיִּהְיֶה,שיהיה,sheyihye,"so be it, fine (resignation)","soit, si tu veux (résignation)",expression,aleph,expressions,,,
+498,לְחַבֵּר,לחבר,lechaber,"to connect, to plug in; to add up","relier, brancher ; additionner",verbe,bet,verbes,חבר,"to join, friend, society","lier, ami, société"
+499,מִיָּד,מיד,miyad,"right away, immediately","tout de suite, immédiatement",adverbe,aleph,adverbes,,,
+500,שְׁלִישִׁי,שלישי,shlishi,third,troisième,nombre,aleph,nombres,שלש,three,trois
+501,אֵשׁ,אש,esh,fire,feu,nom,aleph,nature,,,
+502,דּוֹד,דוד,dod,uncle,oncle,nom,aleph,famille,דוד,"uncle, family","oncle, famille"
+503,נֶגֶד,נגד,neged,against,contre,mot-outil,aleph,grammaire,,,
+504,מָטוֹס,מטוס,matos,"airplane, plane",avion,nom,aleph,transport,טוס,to fly (plane),voler (avion)
+505,רְצִינִי,רציני,retzini,serious,sérieux,adjectif,aleph,adjectifs,רצן,serious,sérieux
+506,שָׁכֵן,שכן,shachen,neighbor,voisin,nom,aleph,maison,שכן,"to live, neighbor","habiter, voisin"
+507,מֻשְׁלָם,משלם,mushlam,perfect,parfait,adjectif,aleph,adjectifs,שלם,"complete, to pay, peace","complet, payer, paix"
+508,שֶׁבַע,שבע,sheva,seven (f.; counting form),sept (f. ; forme pour compter),nombre,aleph,nombres,שבע,seven; week,sept ; semaine
+509,צוּרָה,צורה,tzura,form; manner,forme ; manière,nom,aleph,essentiels,צור,"shape, to form","forme, façonner"
+510,מֵידָע,מידע,meida,information,information(s),nom,aleph,essentiels,ידע,to know,savoir
+511,שָׁקֵט,שקט,shaket,"quiet, calm",calme / silencieux,adjectif,aleph,adjectifs,שקט,calm,calme
+512,לָשִׁיר,לשיר,lashir,to sing,chanter,verbe,bet,verbes,שיר,to sing,chanter
+513,עֶזְרָה,עזרה,ezra,help,aide,nom,aleph,essentiels,עזר,to help,aider
+514,סְתָם,סתם,stam,"for no reason, just because; just kidding","pour rien, comme ça ; je plaisante",expression,aleph,expressions,,,
+515,שָׁנָה,שנה,shana,year,année,nom,aleph,temps,שנה,to change; year; two,changer ; année ; deux
+516,שֵׁנָה,שנה,shena,sleep,sommeil,nom,aleph,sante,ישן,to sleep; old,dormir ; vieux
+517,אֶתְכֶם / אֶתְכֶן,אתכם / אתכן,etchem / etchen,"you (object, m. / f. pl.)",vous (complément d'objet),mot-outil,bet,grammaire,,,
+518,חֵלֶק,חלק,chelek,"part, share","partie, part",nom,aleph,essentiels,חלק,"to share, part; smooth","partager, partie ; lisse"
+519,קָשׁוּר,קשור,kashur,"related, connected",lié,adjectif,aleph,adjectifs,קשר,"to tie, to contact","lier, contacter"
+520,לִסְמֹךְ,לסמך,lismoch,"to rely on, to trust (עַל)","compter sur, faire confiance (עַל)",verbe,bet,verbes,סמך,to rely on,s'appuyer sur
+521,לִיצֹר,ליצר,litzor,to create,créer,verbe,bet,verbes,יצר,"to create, to produce","créer, produire"
+522,לִבְנוֹת,לבנות,livnot,to build,construire,verbe,bet,verbes,בנה,to build,construire
+523,צֶוֶת,צות,tzevet,"team, staff","équipe, personnel",nom,aleph,metiers,,,
+524,מֵת,מת,met,dead (adj.),mort (adj.),adjectif,aleph,adjectifs,מות,to die,mourir
+525,מֶטֶר,מטר,meter,meter,mètre,nom,aleph,nombres,,,
+526,לְהַסְבִּיר,להסביר,lehasbir,to explain,expliquer,verbe,bet,verbes,סבר,to explain,expliquer
+527,לִסְלֹחַ,לסלח,lislo'ach,to forgive,pardonner,verbe,bet,verbes,סלח,to forgive,pardonner
+528,בֶּגֶד,בגד,beged,"piece of clothing, garment",vêtement,nom,aleph,vetements,בגד,clothing; to betray,vêtement ; trahir
+529,חַלּוֹן,חלון,chalon,window,fenêtre,nom,aleph,maison,חלל,"hollow, space","creux, espace"
+530,לִלְבֹּשׁ,ללבש,lilbosh,"to wear, to put on","porter, mettre (un vêtement)",verbe,bet,verbes,לבש,to get dressed,s'habiller
+531,אָנוּ,אנו,anu,we (formal),nous (soutenu),mot-outil,bet,grammaire,,,
+532,גְּרָם,גרם,gram,gram,gramme,nom,aleph,nombres,,,
+533,אֶרֶץ,ארץ,eretz,"country, land; (הָאָרֶץ) Israel","pays, terre ; (הָאָרֶץ) Israël",nom,aleph,essentiels,ארץ,"land, country","terre, pays"
+534,לִפֹּל,לפל,lipol,to fall,tomber,verbe,bet,verbes,נפל,to fall,tomber
+535,שׁוֹנֶה,שונה,shone,different,différent,adjectif,aleph,adjectifs,שנה,to change; year; two,changer ; année ; deux
+536,תֵּה,תה,teh,tea,thé,nom,aleph,nourriture,,,
+537,דָּם,דם,dam,blood,sang,nom,aleph,corps,,,
+538,חָסֵר,חסר,chaser,"missing, lacking",manquant,adjectif,aleph,adjectifs,חסר,to lack,manquer
+539,לְהַעֲלוֹת,להעלות,leha'alot,"to bring up, to raise; to post (online)","monter (qqch), augmenter ; publier (en ligne)",verbe,bet,verbes,עלה,to go up,monter
+540,רֶכֶב,רכב,rechev,vehicle,véhicule,nom,aleph,transport,רכב,"to ride, vehicle","monter, véhicule"
+541,מֹתֶק,מתק,motek,"sweetie, darling (lit. “sweetness”)","chéri(e), mon cœur (litt. douceur)",nom,aleph,personnes,מתק,sweet,"doux, sucré"
+542,תְּשׁוּבָה,תשובה,tshuva,answer,réponse,nom,aleph,ecole,שוב,to come back,revenir
+543,לְאַפְשֵׁר,לאפשר,leafsher,"to allow, to make possible","permettre, rendre possible",verbe,bet,verbes,אפשר,,
+544,לְבַצֵּעַ,לבצע,levatze'a,"to carry out, to perform","exécuter, réaliser",verbe,bet,verbes,בצע,"to carry out, to accomplish","exécuter, réaliser"
+545,פָּחוֹת,פחות,pachot,less,moins,mot-outil,bet,grammaire,,,
+546,רוּחַ,רוח,ruach,wind,vent,nom,aleph,nature,רוח,"wind, spirit; profit","vent, esprit ; profit"
+547,חֲמִשָּׁה,חמשה,chamisha,five (m.),cinq (m.),nombre,aleph,nombres,,,
+548,מָלוֹן,מלון,malon,hotel,hôtel,nom,aleph,lieux,לון,to complain; to stay overnight,se plaindre ; passer la nuit
+549,פְּרִי,פרי,pri,fruit,fruit,nom,aleph,nourriture,פרה,"to bear fruit, to be fertile; hence פְּרִי, fruit","fructifier, être fécond ; d'où פְּרִי, fruit"
+550,לְפַטֵּר,לפטר,lefater,"to fire, to lay off",licencier,verbe,bet,verbes,פטר,"to release, to fire","libérer, renvoyer"
+551,לִזְכּוֹת,לזכות,lizkot,to win (a prize); to be privileged to,gagner (un prix) ; avoir le mérite,verbe,bet,verbes,זכה,"to deserve, right, to win","mériter, droit, gagner"
+552,גַּב,גב,gav,back,dos,nom,aleph,corps,,,
+553,לְהִתְמוֹדֵד,להתמודד,lehitmoded,"to cope with, to face","faire face, affronter",verbe,bet,verbes,מדד,to measure,mesurer
+554,בִּנְיָן,בנין,binyan,building,bâtiment,nom,aleph,lieux,בנה,to build,construire
+555,דַּק,דק,dak,thin / fine,fin / mince,adjectif,aleph,adjectifs,דקק,"thin, fine; minute","fin, mince ; minute"
+556,לִשְׂנֹא,לשנא,lisno,to hate,"détester, haïr",verbe,bet,verbes,שנא,to hate,haïr
+557,תּוֹר,תור,tor,turn; line; appointment,tour ; file d'attente ; rendez-vous (médecin…),nom,aleph,jeux,,,
+558,לִשְׁכַּב,לשכב,lishkav,"to lie down, to be lying","se coucher, être allongé",verbe,bet,verbes,שכב,to lie down,se coucher
+559,לָגַעַת,לגעת,laga'at,to touch,toucher,verbe,bet,verbes,נגע,"to touch, to reach","toucher, atteindre"
+560,לַעֲקֹב,לעקב,la'akov,to follow (אַחֲרֵי),suivre (אַחֲרֵי),verbe,bet,verbes,עקב,to follow; heel,suivre ; talon
+561,בְּחַיֶּיךָ,בחייך,bechayecha,"please, come on (insistent)","je t'en prie, s'il te plaît (insistant)",expression,aleph,expressions,,,
+562,לְהִתְרָאוֹת,להתראות,lehitra'ot,see you soon,à bientôt,expression,aleph,salutations,,,
+563,מִסְעָדָה,מסעדה,mis'ada,restaurant,restaurant,nom,aleph,nourriture,סעד,"to feed, to support","restaurer, soutenir"
+564,לְלַמֵּד,ללמד,lelamed,to teach,enseigner,verbe,bet,verbes,למד,to learn,apprendre
+565,לְשַׁחְרֵר,לשחרר,leshachrer,"to release, to free",libérer,verbe,bet,verbes,שחרר,to free,libérer
+566,מוֹעֲדוֹן,מועדון,mo'adon,club; nightclub,club ; boîte de nuit,nom,aleph,lieux,יעד,"to set, to designate","fixer, destiner"
+567,טָעוּת,טעות,ta'ut,mistake,erreur,nom,aleph,essentiels,טעה,to be mistaken,se tromper
+568,חָלָק,חלק,chalak,smooth; slippery,lisse ; glissant,adjectif,aleph,adjectifs,חלק,"to share, part; smooth","partager, partie ; lisse"
+569,טִפֵּשׁ,טפש,tipesh,"stupid, silly",bête,adjectif,aleph,adjectifs,טפש,foolishness,bêtise
+570,סַכִּין,סכין,sakin,knife,couteau,nom,aleph,nourriture,,,
+571,לְתַקֵּן,לתקן,letaken,"to fix, to repair",réparer,verbe,bet,verbes,תקן,"to repair, standard","réparer, norme"
+572,לְהָרִים,להרים,leharim,"to raise, to lift","lever, soulever",verbe,bet,verbes,רום,"high, to raise","haut, élever"
+573,לְהַחְלִיף,להחליף,lehachlif,"to change, to replace, to exchange","changer, remplacer, échanger",verbe,bet,verbes,חלף,"to change, to pass","changer, passer"
+574,שֵׂכֶל,שכל,sechel,"intelligence, common sense","intelligence, bon sens",nom,aleph,essentiels,שכל,,
+575,לְנַהֵל,לנהל,lenahel,to manage,gérer,verbe,bet,verbes,נהל,"to run, to manage","diriger, gérer"
+576,שִׁשָּׁה,ששה,shisha,six (m.),six (m.),nombre,aleph,nombres,,,
+577,לְתַקְשֵׁר,לתקשר,letaksher,to communicate,communiquer,verbe,bet,verbes,תקשר,,
+578,יַאלְלָה,יאללה,yalla,"come on! / let's go! (borrowed from Arabic, very common)","allez ! / vas-y ! (emprunté de l'arabe, très courant)",expression,aleph,expressions,,,
+579,לְיַד,ליד,leyad,"next to, near","à côté de, près de",mot-outil,bet,grammaire,,,
+580,כְּלָל,כלל,klal,"rule; (בִּכְלָל) at all, in general","règle ; (בִּכְלָל) du tout, en général",nom,aleph,jeux,כלל,"all, general","tout, général"
+581,סַבָּא,סבא,saba,grandfather,grand-père,nom,aleph,famille,,,
+582,פְּגִישָׁה,פגישה,pgisha,"meeting, appointment","rendez-vous, réunion",nom,aleph,essentiels,פגש,to meet,rencontrer
+583,לִנְהֹג,לנהג,linhog,to drive,conduire,verbe,bet,verbes,נהג,to drive; custom,conduire ; coutume
+584,מְשֻׁגָּע,משגע,meshuga,crazy,fou,adjectif,aleph,adjectifs,שגע,madness,folie
+585,קִיר,קיר,kir,wall,mur,nom,aleph,maison,,,
+586,אִישִׁי,אישי,ishi,personal,personnel,adjectif,aleph,adjectifs,,,
+587,לֵהָנוֹת,להנות,lehanot,to enjoy (מִ),"profiter, apprécier (מִ)",verbe,bet,verbes,הנה,"pleasure, to enjoy","plaisir, profiter"
+588,פֶּה,פה,peh,mouth,bouche,nom,aleph,corps,,,
+589,אֱלֹהִים,אלהים,elohim,God,Dieu,nom,aleph,personnes,,,
+590,כֻּלָּן / כֻּלְּכֶם,כלן / כלכם,kulan / kulchem,all of them (f.) / all of you,elles toutes / vous tous,mot-outil,bet,grammaire,,,
+591,שְׁאָר,שאר,she'ar,"rest, remainder",reste,nom,aleph,essentiels,שאר,to remain,rester
+592,מַשִּׂימָה,משימה,masima,"task, mission",tâche,nom,aleph,ecole,שים,"to put, to place","mettre, placer"
+593,כּוֹכָב,כוכב,kochav,star,étoile,nom,aleph,nature,,,
+594,לְהוֹפִיעַ,להופיע,lehofi'a,to appear; to perform (on stage),apparaître ; se produire (sur scène),verbe,bet,verbes,יפע,to appear,apparaître
+595,חָכָם,חכם,chacham,"smart, clever",intelligent,adjectif,aleph,adjectifs,חכם,"wise, smart","sage, intelligent"
+596,מַטָּרָה,מטרה,matara,"goal, aim","but, objectif",nom,aleph,essentiels,נטר,to guard; goal,garder ; but
+597,רָגִיל,רגיל,ragil,"normal, usual",normal / habituel,adjectif,aleph,adjectifs,רגל,"foot, habit","pied, habitude"
+598,אֵם,אם,em,mother (formal),mère (soutenu),nom,aleph,personnes,,,
+599,לְנַצֵּחַ,לנצח,lenatzeach,"to win, to defeat","gagner, vaincre",verbe,bet,verbes,נצח,to win; eternity,vaincre ; éternité
+600,לְהַרְשׁוֹת,להרשות,leharshot,to allow,permettre,verbe,bet,verbes,רשה,to allow,permettre
+601,גָּבוֹהַּ,גבוה,gavoha,"tall, high",haut,adjectif,aleph,adjectifs,גבה,"high; to collect, to back up","haut ; percevoir, sauvegarder"
+602,חָמוּד,חמוד,chamud,cute,mignon,adjectif,aleph,adjectifs,חמד,"to desire, cute","désirer, mignon"
+603,שֵׁרוּתִים,שרותים,sherutim,"restroom, toilets",toilettes,nom,aleph,maison,שרת,to serve,servir
+604,יֶדַע,ידע,yeda,knowledge,"savoir, connaissances",nom,aleph,ecole,ידע,to know,savoir
+605,מִשְׂחָק,משחק,mis'chak,"game, match","match, partie",nom,aleph,sport,שחק,"to play, to laugh","jouer, rire"
+606,מִשְׂחָק,משחק,mis'chak,game,jeu,nom,aleph,jeux,שחק,"to play, to laugh","jouer, rire"
+607,זָקֵן,זקן,zaken,old (person),vieux (personne),adjectif,aleph,adjectifs,זקן,old age; beard,vieillesse ; barbe
+608,אֶפְשָׁרִי,אפשרי,efshari,possible,possible,adjectif,aleph,adjectifs,,,
+609,חַג,חג,chag,"(Jewish) holiday, festival","fête (juive), jour férié",nom,aleph,temps,חגג,to celebrate,fêter
+610,מְהִירוּת,מהירות,mehirut,speed,vitesse,nom,aleph,transport,מהר,fast,vite
+611,מְעַט,מעט,me'at,"little, a little","peu, un peu",adverbe,aleph,adverbes,מעט,few,peu
+612,יְרוּשָׁלַיִם,ירושלים,yerushalayim,Jerusalem,Jérusalem,nom,aleph,geographie,,,
+613,אֵין בְּעָיָה,אין בעיה,ein be'aya,no problem,pas de problème,expression,aleph,expressions,,,
+614,בֹּקֶר טוֹב,בקר טוב,boker tov,good morning,bonjour (matin),expression,aleph,salutations,,,
+615,אַחַר כָּךְ,אחר כך,achar kach,"afterward, later","ensuite, plus tard",adverbe,aleph,adverbes,אחר,"after, behind; other","après, derrière ; autre"
+616,כׇּל הַזְּמַן,כל הזמן,kol hazman,all the time,tout le temps,expression,aleph,expressions,,,
+617,הַכֹּל בְּסֵדֶר,הכל בסדר,hakol beseder,everything's fine,tout va bien,expression,aleph,expressions,,,
+618,לִפְנֵי שֶׁ־,לפני ש,lifnei she-,before,"avant que, avant de",mot-outil,gimel,grammaire,,,
+619,לֶחֶם,לחם,lechem,bread,pain,nom,aleph,nourriture,לחם,bread; to fight,pain ; combattre
+620,שַׁבָּת,שבת,shabat,Shabbat; Saturday,Chabbat ; samedi,nom,aleph,temps,שבת,"to cease, Shabbat","cesser, Chabbat"
+621,עִבְרִית,עברית,ivrit,Hebrew (language),hébreu (langue),nom,aleph,ecole,עבר,"to pass, to cross","passer, traverser"
+622,יִשְׂרְאֵלִי,ישראלי,yisre'eli,Israeli,israélien,adjectif,aleph,adjectifs,,,
+623,לְהִתְחַתֵּן,להתחתן,lehitchaten,to get married,se marier,verbe,bet,verbes,חתן,"groom, son-in-law; to get married","marié, gendre ; se marier"
+624,אָרוֹךְ,ארוך,aroch,long,long,adjectif,aleph,adjectifs,ארך,"long, duration","long, durée"
+625,לְאַחֵר,לאחר,le'acher,to be late,être en retard,verbe,bet,verbes,אחר,"after, behind; other","après, derrière ; autre"
+626,בְּקָרוֹב,בקרוב,bekarov,"soon, shortly","bientôt, prochainement",adverbe,aleph,adverbes,קרב,near; fight,proche ; combat
+627,מָוֶת,מות,mavet,death,la mort,nom,aleph,essentiels,מות,to die,mourir
+628,רֹב,רב,rov,"most, the majority","la plupart, la majorité",mot-outil,aleph,grammaire,,,
+629,קֶטַע,קטע,keta,"passage, excerpt; (colloq.) thing, vibe","passage, extrait ; (fam.) truc, délire",nom,aleph,essentiels,קטע,"to cut off, excerpt","couper, extrait"
+630,צׇהֳרַיִם,צהרים,tzohorayim,noon; early afternoon,midi ; début d'après-midi,nom,aleph,temps,צהר,noon; to declare,midi ; déclarer
+631,חֲנוּת,חנות,chanut,"store, shop",magasin,nom,aleph,lieux,חנה,"to park, to camp","s'arrêter, camper"
+632,זָהָב,זהב,zahav,gold; golden,or ; doré,adjectif,aleph,couleurs,זהב,gold,or
+633,לְהִסְתּוֹבֵב,להסתובב,lehistovev,to turn around; to wander around,tourner (sur soi) ; se balader,verbe,bet,verbes,סבב,"to turn, around","tourner, autour"
+634,דּוֹלָר,דולר,dolar,dollar,dollar,nom,aleph,argent,,,
+635,לְוַדֵּא,לודא,levade,"to make sure, to check","s'assurer, vérifier",verbe,bet,verbes,ודא,"certainty, to make sure","certitude, vérifier"
+636,לְהוֹבִיל,להוביל,lehovil,to lead,"mener, conduire",verbe,bet,verbes,יבל,"to lead, to transport","mener, transporter"
+637,אַף,אף,af,nose,nez,nom,aleph,corps,אנף,nose; anger,nez ; colère
+638,כֵּיף,כיף,kef,"fun, enjoyment; (it's) fun, nice","plaisir, amusement ; (c'est) sympa",nom,aleph,emotions,,,
+639,בַּקְבּוּק,בקבוק,bakbuk,bottle,bouteille,nom,aleph,nourriture,,,
+640,לְהַזְכִּיר,להזכיר,lehazkir,to remind; to mention,rappeler ; mentionner,verbe,bet,verbes,זכר,to remember; male,se souvenir ; mâle
+641,כָּחוֹל,כחול,kachol,blue,bleu,adjectif,aleph,couleurs,כחל,blue,bleu
+642,מָזוֹן,מזון,mazon,food,"nourriture, alimentation",nom,aleph,nourriture,זון,to feed,nourrir
+643,מֹחַ,מח,mo'ach,brain,cerveau,nom,aleph,corps,,,
+644,לְהִשְׁתַּנּוֹת,להשתנות,lehishtanot,to change (intransitive),changer (intransitif),verbe,bet,verbes,שנה,to change; year; two,changer ; année ; deux
+645,מְעַנְיֵן,מענין,me'anyen,interesting,intéressant,adjectif,aleph,adjectifs,ענין,interest,intérêt
+646,רָחוֹק,רחוק,rachok,far,loin,adjectif,aleph,adjectifs,רחק,far,loin
+647,גּוּף,גוף,guf,body,corps,nom,aleph,essentiels,גוף,body,corps
+648,חֶבְרָה,חברה,chevra,society; company,société ; entreprise,nom,aleph,societe,חבר,"to join, friend, society","lier, ami, société"
+649,לְהִסְתַּדֵּר,להסתדר,lehistader,"to manage, to get by; to work out; to get along (with)",se débrouiller ; s'arranger ; s'entendre (avec),verbe,bet,verbes,סדר,"order, to tidy up","ordre, ranger"
+650,חֲלוֹם,חלום,chalom,dream,rêve,nom,aleph,essentiels,חלם,to dream; to heal,rêver ; guérir
+651,לֶאֱסֹף,לאסף,le'esof,"to collect, to gather; to pick up (sb)","ramasser, rassembler ; aller chercher (qqn)",verbe,bet,verbes,אסף,to gather,rassembler
+652,לְהִצְטָרֵף,להצטרף,lehitztaref,to join,se joindre,verbe,bet,verbes,צרף,"to join, combine","joindre, combiner"
+653,בַּנְק,בנק,bank,bank,banque,nom,aleph,lieux,,,
+654,מַגְנִיב,מגניב,magniv,cool / awesome,cool / chouette,expression,aleph,expressions,,,
+655,שׁוֹטֵר,שוטר,shoter,police officer,policier,nom,aleph,metiers,שטר,bill; document,police ; document
+656,מַעֲבָר,מעבר,ma'avar,passage; transition; move,passage ; transition ; déménagement,nom,aleph,essentiels,עבר,"to pass, to cross","passer, traverser"
+657,לִטְעוֹת,לטעות,lit'ot,"to make a mistake, to be wrong",se tromper,verbe,bet,verbes,טעה,to be mistaken,se tromper
+658,תָּא,תא,ta,"compartment, booth; cell","cabine, compartiment ; cellule",nom,aleph,essentiels,,,
+659,לְצַלֵּם,לצלם,letzalem,"to photograph, to film",photographier,verbe,bet,verbes,צלם,"image, to photograph","image, photographier"
+660,עֶשְׂרִים,עשרים,esrim,twenty,vingt,nombre,aleph,nombres,עשר,ten; wealth,dix ; richesse
+661,אֲוִיר,אויר,avir,air,air,nom,aleph,essentiels,,,
+662,רָאשִׁי,ראשי,rashi,"main, head, chief","principal, en chef",adjectif,aleph,adjectifs,,,
+663,לִשְׁתֹּק,לשתק,lishtok,"to be quiet, to stay silent",se taire,verbe,bet,verbes,שתק,"silence, to be silent","silence, se taire"
+664,שָׂדֶה,שדה,sade,field,champ,nom,aleph,lieux,,,
+665,לִשְׁבֹּר,לשבר,lishbor,to break,casser,verbe,bet,verbes,שבר,to break,casser
+666,קֹדֶם,קדם,kodem,first; before,d'abord ; avant,mot-outil,bet,grammaire,,,
+667,לָקוּם,לקום,lakum,to get up,se lever,verbe,bet,verbes,קום,"to get up, to exist, place","se lever, exister, lieu"
+668,לְחַלֵּק,לחלק,lechalek,"to share, to distribute; to divide","partager, distribuer ; diviser",verbe,bet,verbes,חלק,"to share, part; smooth","partager, partie ; lisse"
+669,עָלוּל,עלול,alul,"liable to, likely to (negative)","risquer de, pouvoir (négatif)",adjectif,aleph,adverbes,,,
+670,סָפֵק,ספק,safek,doubt,doute,nom,aleph,essentiels,ספק,"to doubt; to supply, to suffice","douter ; fournir, suffire"
+671,מִילְיוֹן,מיליון,milyon,million,million,nombre,aleph,nombres,,,
+672,לְוַתֵּר,לותר,levater,"to give up, to let go","renoncer, céder",verbe,bet,verbes,ותר,"to give up, to concede","renoncer, céder"
+673,לְפִי,לפי,lefi,according to,"selon, d'après",mot-outil,bet,grammaire,,,
+674,לְהַסְפִּיק,להספיק,lehaspik,to have time to; to be enough,avoir le temps de ; suffire,verbe,bet,verbes,ספק,"to doubt; to supply, to suffice","douter ; fournir, suffire"
+675,לְהִתְנַהֵג,להתנהג,lehitnaheg,to behave,se comporter,verbe,bet,verbes,נהג,to drive; custom,conduire ; coutume
+676,קְבוּצָה,קבוצה,kvutza,team,équipe,nom,aleph,sport,קבץ,to gather,rassembler
+677,אַף אֶחָד,אף אחד,af echad,"no one, nobody",personne,adverbe,aleph,adverbes,,,
+678,שָׁוֶה,שוה,shave,worth (it); equal,qui vaut (la peine) ; égal,adjectif,aleph,adjectifs,שוה,"equal, to be worth","égal, valoir"
+679,הוֹרִים,הורים,horim,parents,parents,nom,aleph,personnes,הרה,pregnancy,grossesse
+680,לְהַתְאִים,להתאים,lehatim,"to suit, to fit; to adapt","convenir, aller (à) ; adapter",verbe,bet,verbes,תאם,"to match, twin","correspondre, jumeau"
+681,לְהַעֲרִיךְ,להעריך,leha'arich,to value / to appreciate,estimer / apprécier,verbe,bet,verbes,ערך,"to arrange, to estimate, value","disposer, estimer, valeur"
+682,מְעֻלֶּה,מעלה,me'ule,"excellent, great","excellent, super",adjectif,aleph,adjectifs,עלה,to go up,monter
+683,רַכֶּבֶת,רכבת,rakevet,train,train,nom,aleph,transport,רכב,"to ride, vehicle","monter, véhicule"
+684,טַבַּעַת,טבעת,taba'at,ring,bague,nom,aleph,vetements,טבע,"nature; to drown, to mint (coins)","nature ; couler, frapper (monnaie)"
+685,לְהִתְעוֹרֵר,להתעורר,lehitorer,to wake up,se réveiller,verbe,bet,verbes,עור,skin; to awaken; blind,peau ; éveiller ; aveugle
+686,עוּגָה,עוגה,uga,cake,gâteau,nom,aleph,nourriture,עוג,cake,gâteau
+687,מֻקְדָּם,מקדם,mukdam,early,tôt,adverbe,aleph,temps,קדם,"before, ahead","avant, en avance"
+688,לִקְפֹּץ,לקפץ,likpotz,to jump,sauter,verbe,bet,verbes,קפץ,to jump,sauter
+689,שִׁיר,שיר,shir,song,chanson,nom,aleph,musique,שיר,to sing,chanter
+690,צָרָה,צרה,tzara,"trouble, misfortune; (pl.) problems","ennui, malheur ; (pl.) problèmes",nom,aleph,essentiels,צרר,"narrow, distress","étroit, détresse"
+691,קַיָּם,קים,kayam,existing,existant,adjectif,aleph,adjectifs,קום,"to get up, to exist, place","se lever, exister, lieu"
+692,לִסְבֹּל,לסבל,lisbol,"to suffer; to stand, to bear",souffrir ; supporter,verbe,bet,verbes,סבל,to bear,supporter
+693,לְהִתְרַחֵק,להתרחק,lehitrachek,to move away,s'éloigner,verbe,bet,verbes,רחק,far,loin
+694,מֵעַל,מעל,me'al,above,au-dessus de,mot-outil,bet,grammaire,,,
+695,לַמְרוֹת,למרות,lamrot,despite,malgré,mot-outil,bet,grammaire,,,
+696,לִפְעֹל,לפעל,lif'ol,to act,agir,verbe,bet,verbes,פעל,to act,agir
+697,בְּעֵרֶךְ,בערך,be'erech,"about, approximately",environ,adverbe,aleph,adverbes,ערך,"to arrange, to estimate, value","disposer, estimer, valeur"
+698,שִׁשִּׁי,ששי,shishi,sixth,sixième,nombre,aleph,nombres,,,
+699,חֶשְׁבּוֹן,חשבון,cheshbon,"bill, check; account","addition, facture ; compte",nom,aleph,argent,חשב,"to think, to calculate","penser, calculer"
+700,מְאֻשָּׁר,מאשר,me'ushar,"happy, blissful; approved, authorized","heureux, comblé ; approuvé, autorisé",adjectif,aleph,emotions,אשר,happiness; to confirm,bonheur ; confirmer
+701,לִגְנֹב,לגנב,lignov,to steal,voler (dérober),verbe,bet,verbes,גנב,to steal,voler (dérober)
+702,גָּמוּר,גמור,gamur,"finished; complete, total","fini ; complet, total",adjectif,aleph,adjectifs,גמר,to finish,finir
+703,לְתוֹךְ,לתוך,letoch,into (movement),"dans, à l'intérieur (mouvement)",mot-outil,bet,grammaire,,,
+704,צוֹדֵק,צודק,tzodek,right (to be right),avoir raison (qui a raison),adjectif,aleph,adjectifs,צדק,justice,justice
+705,יְכֹלֶת,יכלת,yecholet,ability,capacité,nom,aleph,essentiels,יכל,to be able,pouvoir
+706,לְנַקּוֹת,לנקות,lenakot,to clean,nettoyer,verbe,bet,verbes,נקה,"clean, to clean","propre, nettoyer"
+707,כְּבִישׁ,כביש,kvish,road,route,nom,aleph,lieux,כבש,"to conquer, to pave","conquérir, paver"
+708,עוֹף,עוף,of,chicken; poultry,poulet ; volaille,nom,aleph,nourriture,עוף,to fly (bird),voler (oiseau)
+709,לְהַכּוֹת,להכות,lehakot,"to hit, to strike","frapper, battre",verbe,bet,verbes,נכה,to hit; disability,frapper ; handicap
+710,מִלְחָמָה,מלחמה,milchama,war,guerre,nom,aleph,societe,לחם,bread; to fight,pain ; combattre
+711,כַּדּוּר,כדור,kadur,ball,ballon,nom,aleph,sport,כדר,ball,"boule, ballon"
+712,כַּדּוּר (תְּרוּפָה),כדור (תרופה),kadur (trufa),"pill, tablet (medicine)","comprimé, cachet (médicament)",nom,aleph,sante,כדר,ball,"boule, ballon"
+713,כְּאֵב,כאב,ke'ev,pain,douleur,nom,aleph,sante,כאב,pain,douleur
+714,חֶבְרֶה,חברה,chevre,guys / folks (to address a group),les gars / la bande (pour interpeller un groupe),expression,aleph,expressions,,,
+715,אֲרוּחַת צׇהֳרַיִם,ארוחת צהרים,aruchat tzohorayim,lunch,déjeuner,nom,aleph,nourriture,ארח,to host; meal,accueillir ; repas
+716,לַעֲרֹךְ,לערך,laaroch,to hold (a party); to set (the table); to edit,organiser (une fête) ; dresser (la table) ; éditer,verbe,bet,verbes,ערך,"to arrange, to estimate, value","disposer, estimer, valeur"
+717,קַו,קו,kav,line,ligne,nom,aleph,essentiels,,,
+718,שֻׁתָּף,שתף,shutaf,partner; roommate,associé ; colocataire,nom,aleph,personnes,שתף,"to involve, to share","associer, partager"
+719,בְּמִקְרֶה,במקרה,bemikre,by chance; in case of,par hasard ; en cas de,adverbe,aleph,adverbes,קרה,to happen; beam,arriver ; poutre
+720,אַדִּיר,אדיר,adir,awesome / powerful,génial / puissant,adjectif,aleph,adjectifs,אדר,"greatness, power","grandeur, puissance"
+721,נַעַר,נער,na'ar,"teenager, youth, boy","adolescent, garçon",nom,aleph,famille,נער,youth,jeunesse
+722,לִמְשֹׁךְ,למשך,limshoch,to pull; to attract; to withdraw (money),tirer ; attirer ; retirer (argent),verbe,bet,verbes,משך,"to pull, to continue","tirer, continuer"
+723,לְחַיֵּב,לחיב,lechayev,"to oblige, to require",obliger,verbe,bet,verbes,חיב,to obligate,obliger
+724,נִתְרָאֶה,נתראה,nitra'e,"see you later, see you around","à plus tard, on se voit",expression,aleph,salutations,,,
+725,לְזַהוֹת,לזהות,lezahot,"to identify, to recognize","identifier, reconnaître",verbe,bet,verbes,זהה,"identity, to identify","identité, identifier"
+726,תַּפְקִיד,תפקיד,tafkid,"role, function, position","rôle, fonction, poste",nom,aleph,essentiels,פקד,"to order, to deposit, to count","ordonner, déposer, compter"
+727,קַר,קר,kar,cold,froid,adjectif,aleph,adjectifs,קרר,cold,froid
+728,פְּנִימָה,פנימה,pnima,inside (direction),"dedans, à l'intérieur (direction)",adverbe,aleph,adverbes,פנה,"to turn, to free up; face","tourner, se libérer ; visage"
+729,נֶהָג,נהג,nehag,driver,"chauffeur, conducteur",nom,aleph,transport,נהג,to drive; custom,conduire ; coutume
+730,בֶּעָבָר,בעבר,be'avar,"in the past, formerly","autrefois, dans le passé",adverbe,aleph,temps,עבר,"to pass, to cross","passer, traverser"
+731,זֶבֶל,זבל,zevel,"trash, garbage; (colloq.) junk",ordures ; (fam.) camelote,nom,aleph,maison,,,
+732,מְסֻכָּן,מסכן,mesukan,dangerous,dangereux,adjectif,aleph,adjectifs,סכן,danger,danger
+733,תֵּל אָבִיב,תל אביב,tel aviv,Tel Aviv,Tel-Aviv,nom,aleph,geographie,,,
+734,עוֹד לֹא,עוד לא,od lo,not yet,pas encore,mot-outil,aleph,grammaire,,,
+735,מָה שְׁלוֹמְךָ,מה שלומך,ma shlomcha,how are you? (to a man),comment vas-tu ? (à un homme),expression,aleph,salutations,,,
+736,נִרְאֶה לִי,נראה לי,nir'e li,"I think, it seems to me","il me semble, je crois",expression,aleph,expressions,,,
+737,אַף פַּעַם,אף פעם,af pa'am,never,jamais,adverbe,aleph,adverbes,,,
+738,יוֹתֵר מִדַּי,יותר מדי,yoter midai,too much,trop,mot-outil,bet,grammaire,,,
+739,אַחֲרֵי שֶׁ־,אחרי ש,acharei she-,after,après que,mot-outil,gimel,grammaire,,,
+740,בִּגְלַל שֶׁ־,בגלל ש,biglal she-,because,parce que,mot-outil,gimel,grammaire,,,
+741,לָדוּן,לדון,ladun,"to discuss (בְּ), to debate; to judge","discuter (בְּ), débattre ; juger",verbe,bet,verbes,דון,"to judge, to discuss","juger, discuter"
+742,חוֹף,חוף,chof,beach,plage,nom,aleph,voyage,,,
+743,אֶפֶס,אפס,efes,zero,zéro,nombre,aleph,nombres,אפס,"nothingness, zero","néant, zéro"
+744,לִסְגֹּר,לסגר,lisgor,to close,fermer,verbe,bet,verbes,סגר,to close,fermer
+745,אָרוֹן,ארון,aron,"closet, wardrobe",armoire,nom,aleph,maison,,,
+746,לְהִתְקָרֵב,להתקרב,lehitkarev,"to approach, to get closer",s'approcher,verbe,bet,verbes,קרב,near; fight,proche ; combat
+747,נְקֻדָּה,נקדה,nekuda,point; dot,point,nom,aleph,essentiels,נקד,dot,point
+748,עָתִיד,עתיד,atid,future,"avenir, futur",nom,aleph,essentiels,עתד,"future, ready","futur, prêt"
+749,בִּטּוּחַ,בטוח,bituach,insurance,assurance,nom,aleph,argent,בטח,"trust, security","confiance, sécurité"
+750,צֹרֶךְ,צרך,tzorech,"need, necessity","besoin, nécessité",nom,aleph,essentiels,צרך,need,besoin
+751,בִּרְצִינוּת,ברצינות,birtzinut,seriously,sérieusement,adverbe,aleph,adverbes,רצן,serious,sérieux
+752,לְהַבִּיט,להביט,lehabit,"to look at, to gaze","regarder, contempler",verbe,bet,verbes,נבט,to look; to sprout,regarder
+753,יָשָׁר,ישר,yashar,straight,droit,adjectif,aleph,adjectifs,ישר,"straight, direct","droit, direct"
+754,הַתְחָלָה,התחלה,hatchala,beginning,début,nom,aleph,essentiels,תחל,to begin,commencer
+755,לְהַעֲדִיף,להעדיף,leha'adif,to prefer,préférer,verbe,bet,verbes,עדף,"to prefer, surplus","préférer, surplus"
+756,אָסוּר,אסור,asur,forbidden,interdit,adverbe,aleph,adverbes,אסר,"to forbid, to tie up","interdire, attacher"
+757,לְתַכְנֵן,לתכנן,letachnen,to plan,planifier,verbe,bet,verbes,תכנן,"to plan, program","planifier, programmer"
+758,לְהַחְלִיק,להחליק,lehachlik,to slip; to smooth,glisser ; lisser,verbe,bet,verbes,חלק,"to share, part; smooth","partager, partie ; lisse"
+759,לִבְכּוֹת,לבכות,livkot,to cry,pleurer,verbe,bet,verbes,בכה,to cry,pleurer
+760,מְכִירָה,מכירה,mechira,sale,vente,nom,aleph,argent,מכר,to sell,vendre
+761,סוֹד,סוד,sod,secret,secret,nom,aleph,essentiels,סוד,secret,secret
+762,חֹמֶר,חמר,chomer,"material, subject matter","matière, matériau",nom,aleph,essentiels,חמר,material,matière
+763,הַחְלָטָה,החלטה,hachlata,decision,décision,nom,aleph,essentiels,חלט,to decide,décider
+764,לְהִתְקַדֵּם,להתקדם,lehitkadem,"to move forward, to make progress","avancer, progresser",verbe,bet,verbes,קדם,"before, ahead","avant, en avance"
+765,פֶּשַׁע,פשע,pesha,crime,crime,nom,aleph,societe,פשע,crime,crime
+766,לְהַקְטִין,להקטין,lehaktin,"to reduce, to make smaller","réduire, diminuer",verbe,bet,verbes,קטן,small,petit
+767,יָרוֹק,ירוק,yarok,green,vert,adjectif,aleph,couleurs,ירק,"green, vegetable","vert, légume"
+768,בִּירָה,בירה,bira,beer,bière,nom,aleph,nourriture,,,
+769,תֵּשַׁע,תשע,tesha,nine (f.; counting form),neuf (f. ; forme pour compter),nombre,aleph,nombres,תשע,nine,neuf
+770,חֹק,חק,chok,law,loi,nom,aleph,societe,חקק,"law, to engrave","loi, graver"
+771,מֵאֲחוֹרֵי,מאחורי,me'achorei,from behind; behind,derrière,mot-outil,bet,grammaire,,,
+772,שֶׁמֶשׁ,שמש,shemesh,sun,soleil,nom,aleph,nature,,,
+773,כְּלִי,כלי,kli,"tool, utensil; container","outil, ustensile ; récipient",nom,aleph,essentiels,כלה,to finish; utensil,finir ; ustensile
+774,תְּרוּפָה,תרופה,trufa,medicine,médicament,nom,aleph,sante,רפא,to heal,soigner
+775,יַחַס,יחס,yachas,"attitude, relation; (pl.) relationships","attitude, rapport ; (pl.) relations",nom,aleph,essentiels,יחס,relationship,relation
+776,קַיִץ,קיץ,kayitz,summer,été,nom,aleph,temps,קיץ,summer; to wake up,été ; se réveiller
+777,נִתּוּחַ,נתוח,nituach,"surgery, operation",opération,nom,aleph,sante,נתח,"to cut up, to analyze","découper, analyser"
+778,מַרְאָה,מראה,mar'a,mirror,miroir,nom,aleph,maison,ראה,to see,voir
+779,סוֹכֵן,סוכן,sochen,agent,agent,nom,aleph,societe,,,
+780,מְצֻיָּן,מצין,metzuyan,excellent,excellent,adjectif,aleph,adjectifs,צין,"to mark, to note","marquer, noter"
+781,לְהוֹכִיחַ,להוכיח,lehochiach,to prove,prouver,verbe,bet,verbes,יכח,to prove,prouver
+782,יַעַר,יער,ya'ar,forest,forêt,nom,aleph,nature,,,
+783,שָׂמֵחַ,שמח,sameach,"happy, glad",heureux,adjectif,aleph,emotions,שמח,joy,joie
+784,לְהַפְרִיעַ,להפריע,lehafria,to disturb,déranger,verbe,bet,verbes,פרע,to disturb,déranger
+785,סִימָן,סימן,siman,"sign, mark","signe, marque",nom,aleph,essentiels,,,
+786,מִלִּים,מלים,milim (shir),lyrics (of a song),paroles (d'une chanson),nom,aleph,musique,מלל,speech,parole
+787,קָצָר,קצר,katzar,short,court,adjectif,aleph,adjectifs,קצר,short,court
+788,לְהִזָּהֵר,להזהר,lehizaher,"to be careful, to watch out","faire attention, se méfier",verbe,bet,verbes,זהר,caution; radiance,prudence
+789,חַי,חי,chai,alive,vivant,adjectif,aleph,adjectifs,חיה,to live,vivre
+790,מְחִיר,מחיר,mechir,price,prix,nom,aleph,argent,מחר,price; tomorrow,prix ; demain
+791,חַוָּה,חוה,chava,farm,ferme,nom,aleph,lieux,,,
+792,לִתְהוֹת,לתהות,lit'hot,to wonder,se demander,verbe,bet,verbes,תהה,,
+793,פְּרָטִי,פרטי,prati,private,privé,adjectif,aleph,adjectifs,פרט,"detail, private","détail, privé"
+794,לְמַלֵּא,למלא,lemale,to fill out,remplir,verbe,bet,verbes,מלא,"full, to fill","plein, remplir"
+795,לִשְׂכֹּר,לשכר,liskor,to rent (as a tenant),louer (prendre en location),verbe,bet,verbes,שכר,"to rent, salary; drunk","louer, salaire ; ivre"
+796,זָקוּק,זקוק,zakuk,"in need of, to need",avoir besoin de,adjectif,aleph,adverbes,זקק,to refine; to need,raffiner ; avoir besoin
+797,שְׁמוֹנֶה,שמונה,shmoneh,eight,huit,nombre,aleph,nombres,שמנה,eight,huit
+798,שְׁמוֹנָה,שמונה,shmona,eight (m.),huit (m.),nombre,aleph,nombres,,,
+799,כַּף,כף,kaf,spoon,cuillère,nom,aleph,nourriture,כפף,"to bend; palm, spoon","plier ; paume, cuillère"
+800,בִּמְיֻחָד,במיחד,bimyuchad,"especially, in particular","surtout, spécialement",adverbe,aleph,adverbes,יחד,"together, unique","ensemble, unique"
+801,לִכְאֹב,לכאב,lich'ov,"to hurt, to ache","avoir mal, faire mal",verbe,bet,verbes,כאב,pain,douleur
+802,אַחְרָאִי,אחראי,achra'i,"responsible, in charge",responsable,adjectif,aleph,adjectifs,אחר,"after, behind; other","après, derrière ; autre"
+803,עֻבְדָּה,עבדה,uvda,fact,fait,nom,aleph,essentiels,עבד,"to work, to serve","travailler, servir"
+804,יָמִין,ימין,yamin,right,droite,nom,aleph,grammaire,ימן,right,droite
+805,זְכוּת,זכות,zchut,right; merit,droit ; mérite,nom,aleph,essentiels,זכה,"to deserve, right, to win","mériter, droit, gagner"
+806,אֲדָמָה,אדמה,adama,"earth, soil",terre,nom,aleph,nature,אדם,"red, earth, human","rouge, terre, humain"
+807,אֲתָר,אתר,atar,"site (website, tourist site)","site (web, touristique)",nom,aleph,essentiels,,,
+808,חֻקִּי,חקי,chuki,legal,légal,adjectif,bet,adjectifs,חקק,"law, to engrave","loi, graver"
+809,שֶׁטַח,שטח,shetach,"area, territory; surface","terrain, territoire ; surface",nom,bet,essentiels,שטח,"area, to spread out","surface, étendre"
+810,לָשֵׂאת,לשאת,laset,to carry; (with אִשָּׁה) to marry,porter ; (אִשָּׁה) épouser,verbe,bet,verbes,נשא,"to carry, to raise","porter, élever"
+811,לָעוּף,לעוף,la'uf,to fly,voler (dans les airs),verbe,bet,verbes,עוף,to fly (bird),voler (oiseau)
+812,לְהוֹדִיעַ,להודיע,lehodia,to inform / to announce,informer / annoncer,verbe,bet,verbes,ידע,to know,savoir
+813,יָדוּעַ,ידוע,yadu'a,well-known,connu,adjectif,bet,adjectifs,ידע,to know,savoir
+814,לִשְׂרֹד,לשרד,lisrod,to survive,survivre,verbe,bet,verbes,שרד,to survive; office,survivre ; bureau
+815,פְּעֻלָּה,פעלה,pe'ula,"action, activity","action, activité",nom,bet,essentiels,פעל,to act,agir
+816,מַשָּׂאִית,משאית,masa'it,truck,camion,nom,bet,transport,נשא,"to carry, to raise","porter, élever"
+817,לִגְמֹר,לגמר,ligmor,to finish,"finir, terminer",verbe,bet,verbes,גמר,to finish,finir
+818,לְמַנּוֹת,למנות,lemanot,to appoint (to a position),nommer (à un poste),verbe,bet,verbes,מנה,"to count, portion","compter, part"
+819,שָׁעוֹן,שעון,sha'on,"watch, clock",montre,nom,bet,vetements,שעה,hour,heure
+820,לְאַמֵּן,לאמן,le'amen,"to coach, to train",entraîner (coach),verbe,bet,verbes,אמן,"trust, faith; art, training","confiance, foi ; art, entraînement"
+821,מִשְׁטָרָה,משטרה,mishtara,police,police,nom,bet,societe,שטר,bill; document,police ; document
+822,לָלֶדֶת,ללדת,laledet,to give birth (to),"accoucher, donner naissance (à)",verbe,bet,verbes,ילד,"to give birth, child","enfanter, enfant"
+823,מָהִיר,מהיר,mahir,"fast, quick",rapide,adjectif,bet,adjectifs,מהר,fast,vite
+824,רִצְפָּה,רצפה,ritzpa,floor,sol,nom,bet,maison,רצף,floor; continuity,sol ; continuité
+825,מִטְבָּח,מטבח,mitbach,kitchen,cuisine,nom,bet,maison,טבח,to cook,cuisiner
+826,לַחְשֹׁשׁ,לחשש,lachshosh,"to fear, to be afraid that","craindre, avoir peur que",verbe,bet,verbes,חשש,to fear,craindre
+827,לִמְסֹר,למסר,limsor,"to hand over, to deliver; to pass on (a message)","remettre, livrer ; transmettre (un message)",verbe,bet,verbes,מסר,to hand over,transmettre
+828,שָׁבוּעוֹת,שבועות,shavuot,Shavuot (holiday),Chavouot (fête),nom,bet,temps,,,
+829,עָמוֹק,עמוק,amok,deep,profond,adjectif,bet,adjectifs,עמק,"deep, valley","profond, vallée"
+830,רֵיק,ריק,reik,empty,vide,adjectif,bet,adjectifs,ריק,empty,vide
+831,שַׁיָּךְ,שיך,shayach,belonging; relevant,appartenant ; pertinent,adjectif,bet,adjectifs,שיך,to belong,appartenir
+832,לְסַדֵּר,לסדר,lesader,"to tidy up, to arrange","ranger, arranger",verbe,bet,verbes,סדר,"order, to tidy up","ordre, ranger"
+833,פָּתוּחַ,פתוח,patuach,open,ouvert,adjectif,bet,adjectifs,פתח,"to open, to develop","ouvrir, développer"
+834,לִשְׁלֹט,לשלט,lishlot,to control; to have mastered (בְּ),"contrôler, maîtriser (בְּ)",verbe,bet,verbes,שלט,to rule; sign,dominer ; panneau
+835,הָמוֹן,המון,hamon,"loads of, tons of; crowd","plein de, énormément ; foule",adverbe,bet,adverbes,,,
+836,חֲתֻנָּה,חתנה,chatuna,wedding (ceremony),mariage (cérémonie),nom,bet,essentiels,חתן,"groom, son-in-law; to get married","marié, gendre ; se marier"
+837,חֻלְצָה,חלצה,chultza,"shirt, T-shirt, top","chemise, t-shirt, haut",nom,bet,vetements,חלץ,"to free, to take off; shirt","dégager, retirer ; chemise"
+838,לִרְשֹׁם,לרשם,lirshom,"to write down, to note; to prescribe","noter, inscrire ; prescrire",verbe,bet,verbes,רשם,"to register, to note down","inscrire, noter"
+839,לְהַאֲשִׁים,להאשים,lehaashim,to accuse,accuser,verbe,bet,verbes,אשם,"fault, guilt","faute, culpabilité"
+840,לְהַגְבִּיר,להגביר,lehagbir,"to turn up (the volume), to strengthen","augmenter (le volume), renforcer",verbe,bet,verbes,גבר,"strength, man","force, homme"
+841,לִדְפֹּק,לדפק,lidpok,"to knock (on a door); (colloq.) to cheat, to rip off",frapper (à la porte) ; (fam.) arnaquer,verbe,bet,verbes,דפק,"to knock, to beat","frapper, battre"
+842,שִׁנּוּי,שנוי,shinui,change,changement,nom,bet,essentiels,שנה,to change; year; two,changer ; année ; deux
+843,לְהַפְסִיד,להפסיד,lehafsid,"to lose (a match, money)","perdre (un match, de l'argent)",verbe,bet,verbes,פסד,to lose,perdre
+844,מַצְלֵמָה,מצלמה,matzlema,camera,appareil photo,nom,bet,tech,צלם,"image, to photograph","image, photographier"
+845,חָלָב,חלב,chalav,milk,lait,nom,bet,nourriture,חלב,milk,lait
+846,זוּג,זוג,zug,pair; couple,paire ; couple,nom,bet,nombres,זוג,"pair, couple","paire, couple"
+847,תּוֹךְ,תוך,toch,"within, in; (תּוֹךְ כְּדֵי) while","en, dans un délai de ; (תּוֹךְ כְּדֵי) tout en",mot-outil,gimel,grammaire,,,
+848,לְהָרִיחַ,להריח,lehari'ach,"to smell, to sniff",sentir (une odeur),verbe,bet,verbes,ריח,smell,odeur
+849,חׇפְשִׁי,חפשי,chofshi,free,libre,adjectif,bet,adjectifs,חפש,to look for; free,chercher ; libre
+850,צָבָא,צבא,tzava,army,armée,nom,bet,societe,צבא,army,armée
+851,טִפּוּל,טפול,tipul,"treatment, care","traitement, soin",nom,bet,sante,טפל,to take care of,s'occuper de
+852,רָעֵב,רעב,ra'ev,hungry,affamé,adjectif,bet,emotions,רעב,hunger,faim
+853,הִיסְטוֹרְיָה,היסטוריה,historya,history (subject),histoire (discipline),nom,bet,ecole,,,
+854,רֶשֶׁת,רשת,reshet,network; net; chain (of stores),réseau ; filet ; chaîne (magasins),nom,bet,tech,רשת,network,réseau
+855,שְׁטֻיּוֹת,שטיות,shtuyot,"nonsense, silly things","bêtises, n'importe quoi",nom,bet,essentiels,שטה,"foolishness, folly","bêtise, folie"
+856,לַחְתֹּם,לחתם,lachtom,to sign,signer,verbe,bet,verbes,חתם,to sign,signer
+857,לְהַפְחִיד,להפחיד,lehafchid,"to frighten, to scare","effrayer, faire peur",verbe,bet,verbes,פחד,fear,peur
+858,מִן,מן,min,"from, out of (formal, = מִ־)","de, depuis (soutenu, = מִ־)",mot-outil,bet,grammaire,,,
+859,תִּיכוֹן,תיכון,tichon,high school,lycée,nom,bet,ecole,תוך,"middle, inside","milieu, intérieur"
+860,אֶצְבַּע,אצבע,etzba,finger,doigt,nom,bet,corps,צבע,"color, to paint; to point","couleur, peindre ; pointer"
+861,לְהִלָּחֵם,להלחם,lehilachem,to fight,"se battre, combattre",verbe,bet,verbes,לחם,bread; to fight,pain ; combattre
+862,לְהַצְחִיק,להצחיק,lehatzchik,to make laugh,faire rire,verbe,bet,verbes,צחק,to laugh,rire
+863,לָנוּעַ,לנוע,lanu'a,to move,"bouger, se déplacer",verbe,bet,verbes,נוע,to move,bouger
+864,גַּג,גג,gag,roof,toit,nom,bet,maison,,,
+865,נוֹחַ,נוח,no'ach,comfortable,confortable,adjectif,bet,adjectifs,נוח,"rest, comfort","repos, confort"
+866,פָּארְק,פארק,park,park,parc,nom,bet,lieux,,,
+867,נְסִיעָה,נסיעה,nesiya,"trip, ride (in a vehicle)","trajet, voyage (en véhicule)",nom,bet,transport,נסע,to travel,voyager
+868,אֶפְשָׁרוּת,אפשרות,efsharut,"possibility, option",possibilité,nom,bet,essentiels,,,
+869,סוּס,סוס,sus,horse,cheval,nom,bet,animaux,,,
+870,לְהִתְגַּעְגֵּעַ,להתגעגע,lehitga'agea,to miss (sb/sth) (לְ),(qqn/qqch) manquer à (לְ),verbe,bet,verbes,געגע,"longing, nostalgia","manque, nostalgie"
+871,מוּל,מול,mul,"opposite, facing",en face de,mot-outil,bet,grammaire,,,
+872,סַמִּים,סמים,samim,drug(s),drogue(s),nom,bet,societe,,,
+873,יָשָׁן,ישן,yashan,old (object),vieux (objet),adjectif,bet,adjectifs,ישן,to sleep; old,dormir ; vieux
+874,כִּתָּה,כתה,kita,"class, classroom",classe,nom,bet,ecole,כתת,class; to crush,classe
+875,מֵאֵיפֹה,מאיפה,me'eifo,from where,d'où,mot-outil,gimel,grammaire,,,
+876,אַלְכּוֹהוֹל,אלכוהול,alkohol,alcohol,alcool,nom,bet,nourriture,,,
+877,יִתָּכֵן,יתכן,yitachen,"it may be, it’s possible","il se peut, c'est possible",mot-outil,bet,grammaire,כון,"to prepare, to direct; correct","préparer, diriger ; juste"
+878,אֹפֶן,אפן,ofen,"manner, way","manière, façon",nom,bet,essentiels,,,
+879,תַּפְסִיק,תפסיק,tafsik,stop! (to a man),arrête ! (à un homme),expression,aleph,expressions,,,
+880,לַחְתֹּךְ,לחתך,lachtoch,to cut,couper,verbe,bet,verbes,חתך,to cut,couper
+881,הַלְוַאי,הלואי,halevai,if only! let’s hope!,pourvu que ! si seulement !,mot-outil,bet,grammaire,,,
+882,אַחַד עָשָׂר,אחד עשר,achad asar,eleven,onze,nombre,bet,nombres,אחד,"one, unit","un, unité"
+883,שְׁנֵים עָשָׂר,שנים עשר,shneim asar,twelve,douze,nombre,bet,nombres,שנה,to change; year; two,changer ; année ; deux
+884,שְׁלוֹשָׁה עָשָׂר,שלושה עשר,shlosha asar,thirteen,treize,nombre,bet,nombres,שלש,three,trois
+885,טִיסָה,טיסה,tisa,flight,vol (avion),nom,bet,voyage,טוס,to fly (plane),voler (avion)
+886,בְּדִיקָה,בדיקה,bdika,"exam, checkup, test","examen, contrôle, test",nom,bet,sante,בדק,"to check, to examine","vérifier, examiner"
+887,נֵס,נס,nes,miracle,miracle,nom,bet,essentiels,,,
+888,מַבָּט,מבט,mabat,"glance, look",regard,nom,bet,essentiels,נבט,to look; to sprout,regarder
+889,לַחַץ,לחץ,lachatz,pressure; stress,pression ; stress,nom,bet,essentiels,לחץ,"to press, pressure","presser, pression"
+890,שִׁעוּר,שעור,shiur,"lesson, class; rate, proportion","cours ; taux, proportion",nom,bet,ecole,שער,"gate, to estimate; hair","porte, estimer ; cheveux"
+891,לִנְשֹׁם,לנשם,linshom,to breathe,respirer,verbe,bet,verbes,נשם,to breathe,respirer
+892,אוֹטוֹבּוּס,אוטובוס,otobus,bus,bus,nom,bet,transport,,,
+893,אֵזוֹר,אזור,ezor,"area, region","région, zone",nom,bet,societe,,,
+894,לְחַבֵּב,לחבב,lechabev,"to like, to be fond of","apprécier, bien aimer",verbe,bet,verbes,חבב,"to like, affection","aimer, affection"
+895,לְהַצְבִּיעַ,להצביע,lehatzbi'a,to vote / to point,voter / pointer,verbe,bet,verbes,צבע,"color, to paint; to point","couleur, peindre ; pointer"
+896,תּוֹצָאָה,תוצאה,totza'a,"result, consequence","résultat, conséquence",nom,bet,essentiels,יצא,to go out,sortir
+897,אֲנִי בְּסֵדֶר,אני בסדר,ani beseder,I'm fine,je vais bien,expression,aleph,salutations,,,
+898,אֲנִי לֹא מֵבִין,אני לא מבין,ani lo mevin,I don't understand,je ne comprends pas,expression,aleph,expressions,,,
+899,לַיְלָה טוֹב,לילה טוב,layla tov,good night,bonne nuit,expression,aleph,salutations,,,
+900,בֶּן אָדָם,בן אדם,ben adam,"a person, someone","une personne, quelqu'un",nom,bet,personnes,,,
+901,יִהְיֶה בְּסֵדֶר,יהיה בסדר,yihye beseder,it'll be okay,ça va aller,expression,aleph,expressions,,,
+902,אַחַד הַ־ / אַחַת הַ־,אחד ה / אחת ה,achad ha- / achat ha-,one of the (m. / f.),l'un des / l'une des,mot-outil,gimel,grammaire,,,
+903,שֶׁקֶל,שקל,shekel,shekel,shekel,nom,bet,argent,שקל,to weigh,peser
+904,מְנַהֵל,מנהל,menahel,"manager, director","directeur, responsable, manager",nom,bet,metiers,נהל,"to run, to manage","diriger, gérer"
+905,גִּיל,גיל,gil,age,âge,nom,bet,essentiels,,,
+906,מַסְלוּל,מסלול,maslul,"route, course; lane","parcours, itinéraire ; voie",nom,bet,transport,סלל,to pave (a path),frayer (un chemin)
+907,כַּאֲשֶׁר,כאשר,ka'asher,when (formal),"quand, lorsque (soutenu)",mot-outil,aleph,grammaire,,,
+908,פִּנָּה,פנה,pina,corner,"coin, angle",nom,bet,maison,,,
+909,אֵלֶיהָ,אליה,eleha,"to her, toward her","vers elle, à elle",mot-outil,bet,grammaire,,,
+910,לְהוֹרוֹת,להורות,lehorot,to instruct / to order,instruire / ordonner,verbe,bet,verbes,ירה,to shoot; to teach,tirer ; enseigner
+911,תַּחֲנָה,תחנה,tachana,"stop, station","arrêt, station",nom,bet,lieux,חנה,"to park, to camp","s'arrêter, camper"
+912,הֶגְיוֹנִי,הגיוני,hegyoni,logical,logique,adjectif,bet,adjectifs,הגה,"to think, to reason; steering wheel","penser, raisonner ; volant"
+913,לִרְקֹד,לרקד,lirkod,to dance,danser,verbe,bet,verbes,רקד,to dance,danser
+914,קִילוֹמֶטֶר,קילומטר,kilometer,kilometer,kilomètre,nom,bet,nombres,,,
+915,עֵץ,עץ,etz,tree,arbre,nom,bet,nature,,,
+916,מֶלֶךְ,מלך,melech,king,roi,nom,bet,personnes,מלך,"to reign, king","régner, roi"
+917,לַחֲלוּטִין,לחלוטין,lachalutin,"absolutely, totally","absolument, totalement",adverbe,bet,adverbes,חלט,to decide,décider
+918,טַעַם,טעם,ta'am,taste; sense,goût ; sens,nom,bet,essentiels,טעם,to taste,goûter
+919,לִכְעֹס,לכעס,lich'os,"to get angry, to be angry (עַל)","se fâcher, être en colère (עַל)",verbe,bet,verbes,כעס,anger,colère
+920,צַעַד,צעד,tza'ad,step,pas (marche),nom,bet,essentiels,צעד,"step, to march","pas, marcher"
+921,חַיָּל,חיל,chayal,soldier,soldat,nom,bet,personnes,חיל,"army, force","armée, force"
+922,לְהַפְעִיל,להפעיל,lehaf'il,"to activate, to operate","activer, faire fonctionner",verbe,bet,verbes,פעל,to act,agir
+923,הַרְגָּשָׁה,הרגשה,hargasha,"feeling, sensation","sensation, sentiment",nom,bet,essentiels,רגש,feeling,sentiment
+924,כׇּלְשֶׁהוּ,כלשהו,kolshehu,"any, some kind of","quelconque, un certain",adjectif,bet,adjectifs,,,
+925,הַלָּלוּ,הללו,halalu,these (formal),"ces, ceux-ci (soutenu)",mot-outil,bet,grammaire,,,
+926,נַעֲלַיִם,נעלים,na'alayim,shoes,chaussures,nom,bet,vetements,נעל,to lock; shoe,fermer à clé ; chaussure
+927,לְהַצִּיג,להציג,lehatzig,"to present, to show","présenter, montrer",verbe,bet,verbes,יצג,to represent,représenter
+928,אֵצֶל,אצל,etzel,"at the place of, at sb’s place",chez,mot-outil,bet,grammaire,,,
+929,לְנַחֵשׁ,לנחש,lenachesh,to guess,deviner,verbe,bet,verbes,נחש,to guess; snake,deviner ; serpent
+930,מִתּוֹךְ,מתוך,mitoch,out of; from within,"parmi, sur ; à partir de",mot-outil,bet,grammaire,,,
+931,לְהַעֲמִיד,להעמיד,lehaamid,"to stand (sth) up, to set up; (לְהַעֲמִיד פָּנִים) to pretend","dresser, mettre debout ; (לְהַעֲמִיד פָּנִים) faire semblant",verbe,bet,verbes,עמד,to stand,se tenir debout
+932,לְהִפָּרֵד,להפרד,lehipared,"to part, to break up","se séparer, se quitter",verbe,bet,verbes,פרד,to separate,séparer
+933,לְהַגִּישׁ,להגיש,lehagish,"to serve; to submit, to hand in","servir ; remettre, déposer",verbe,bet,verbes,נגש,"to approach, to serve","approcher, servir"
+934,שֵׂעָר,שער,se'ar,hair,cheveux,nom,bet,corps,שער,"gate, to estimate; hair","porte, estimer ; cheveux"
+935,קוֹמָה,קומה,koma,"floor, story",étage,nom,bet,lieux,קום,"to get up, to exist, place","se lever, exister, lieu"
+936,עָסוּק,עסוק,asuk,busy,occupé,adjectif,bet,adjectifs,עסק,"to deal with, business","s'occuper, affaire"
+937,דְּבַשׁ,דבש,dvash,honey,miel,nom,bet,nourriture,דבש,honey,miel
+938,עָדִיף,עדיף,adif,"it’s better, it’s preferable","c'est mieux, mieux vaut",adverbe,bet,adverbes,עדף,"to prefer, surplus","préférer, surplus"
+939,לִכְלֹל,לכלל,lichlol,to include,"inclure, comprendre",verbe,bet,verbes,כלל,"all, general","tout, général"
+940,בֵּית חוֹלִים,בית חולים,beit cholim,hospital,hôpital,nom,bet,lieux,בית,house,maison
+941,לְהִוָּלֵד,להולד,lehivaled,to be born,naître,verbe,bet,verbes,ילד,"to give birth, child","enfanter, enfant"
+942,לַחְטֹף,לחטף,lachtof,to snatch; to kidnap (sb); (colloq.) to catch,arracher ; enlever (qqn) ; (fam.) attraper,verbe,bet,verbes,חטף,"to snatch, to kidnap","arracher, enlever"
+943,לְשַׂמֵּחַ,לשמח,lesame'ach,"to make happy, to please","réjouir, faire plaisir",verbe,bet,verbes,שמח,joy,joie
+944,לִבְטֹחַ,לבטח,livto'ach,to trust (בְּ),faire confiance (בְּ),verbe,bet,verbes,בטח,"trust, security","confiance, sécurité"
+945,לְהִתְנַצֵּל,להתנצל,lehitnatzel,to apologize,s'excuser,verbe,bet,verbes,נצל,to save,sauver
+946,שַׂחְקָן,שחקן,sachkan,actor,acteur,nom,bet,metiers,שחק,"to play, to laugh","jouer, rire"
+947,מִבְחָן,מבחן,mivchan,"test, exam","examen, contrôle",nom,bet,ecole,בחן,"to examine, to test","examiner, tester"
+948,לְהִפָּטֵר,להפטר,lehipater,to get rid (of) (מִ); to pass away (formal),se débarrasser (de) (מִ) ; décéder (soutenu),verbe,bet,verbes,פטר,"to release, to fire","libérer, renvoyer"
+949,הַשָּׁנָה,השנה,hashana,this year,cette année,adverbe,bet,temps,,,
+950,עָשׂוּי,עשוי,asui,made (of); liable to,fait (de) ; susceptible de,adjectif,bet,adjectifs,עשה,"to do, to make",faire
+951,טֶלֶוִיזְיָה,טלויזיה,televizya,television,télévision,nom,bet,essentiels,,,
+952,מַסָּע,מסע,masa,"journey, trek","voyage, périple",nom,bet,voyage,נסע,to travel,voyager
+953,קְרָב,קרב,krav,"battle, fight","bataille, combat",nom,bet,societe,קרב,near; fight,proche ; combat
+954,מִיץ,מיץ,mitz,juice,jus,nom,bet,nourriture,מצץ,"to suck, to squeeze (juice)","sucer, presser (jus)"
+955,מֶרְכָּז,מרכז,merkaz,center,centre,nom,bet,essentiels,רכז,"to concentrate, center","concentrer, centre"
+956,מִכְתָּב,מכתב,michtav,letter (mail),lettre (courrier),nom,bet,essentiels,כתב,to write,écrire
+957,לְהַרְוִיחַ,להרויח,leharviach,to earn (money),gagner (de l'argent),verbe,bet,verbes,רוח,"wind, spirit; profit","vent, esprit ; profit"
+958,אִתָּם,אתם,itam,with them,avec eux,mot-outil,bet,grammaire,,,
+959,גַּן,גן,gan,public garden; kindergarten,jardin public ; jardin d'enfants,nom,bet,lieux,גנן,garden; to protect,jardin ; protéger
+960,לִלְחֹץ,ללחץ,lilchotz,to press; to pressure,appuyer ; mettre la pression,verbe,bet,verbes,לחץ,"to press, pressure","presser, pression"
+961,מַחְשָׁבָה,מחשבה,machshava,thought,pensée,nom,bet,essentiels,חשב,"to think, to calculate","penser, calculer"
+962,חֲמִישִׁי,חמישי,chamishi,fifth,cinquième,nombre,bet,nombres,חמש,five; armed,cinq ; armé
+963,לִרְדֹּף,לרדף,lirdof,"to chase, to pursue (אַחֲרֵי)",poursuivre (אַחֲרֵי),verbe,bet,verbes,רדף,to chase,poursuivre
+964,לִקְבֹּעַ,לקבע,likbo'a,"to set, to decide","fixer, décider",verbe,bet,verbes,קבע,to set,fixer
+965,עוֹנָה,עונה,ona,season,saison,nom,bet,nature,,,
+966,מֶרְחָק,מרחק,merchak,distance,distance,nom,bet,essentiels,רחק,far,loin
+967,אָכֵן,אכן,achen,"indeed, truly",en effet,adverbe,bet,adverbes,,,
+968,חוּם,חום,chum,brown,marron,adjectif,bet,couleurs,חום,brown; heat,"brun, marron ; chaleur"
+969,קוֹד,קוד,kod,code,code,nom,bet,tech,,,
+970,שָׁלֵם,שלם,shalem,"whole, complete","entier, complet",adjectif,bet,adjectifs,שלם,"complete, to pay, peace","complet, payer, paix"
+971,בְּעֶצֶם,בעצם,be'etzem,actually,en fait,adverbe,bet,adverbes,,,
+972,פְּרָס,פרס,pras,prize / award,prix / récompense,nom,bet,ecole,,,
+973,שׂוֹנֵא,שונא,sone,"hates, who hates (m.)","déteste, qui déteste (m.)",adjectif,bet,emotions,שנא,to hate,haïr
+974,אַחְלָה,אחלה,achla,great / awesome,génial / super,expression,aleph,expressions,,,
+975,לְהִתְלַבֵּשׁ,להתלבש,lehitlabesh,to get dressed,s'habiller,verbe,bet,verbes,לבש,to get dressed,s'habiller
+976,אֶצְלִי / אֶצְלְךָ…,אצלי / אצלך…,etzli / etzlecha…,at my place / at your place…,chez moi / chez toi…,mot-outil,aleph,grammaire,,,
+977,רְבִיעִי,רביעי,revi'i,fourth,quatrième,nombre,bet,nombres,רבע,"four, square","quatre, carré"
+978,בְּאֶמְצַע,באמצע,be'emtza,in the middle (of),au milieu (de),mot-outil,bet,grammaire,,,
+979,מִיָּדִי,מידי,miyadi,immediate,immédiat,adjectif,bet,adjectifs,,,
+980,סְגָן,סגן,sgan,"deputy, vice-; lieutenant","adjoint, vice- ; lieutenant",nom,bet,personnes,,,
+981,בּוֹס,בוס,bos,boss (colloq.),"patron, chef (fam.)",nom,bet,metiers,,,
+982,חַשְׁמַל,חשמל,chashmal,electricity,électricité,nom,bet,maison,חשמל,electricity,électricité
+983,לְהִפָּגַע,להפגע,lehipaga,to be hurt; to be offended,être blessé ; se vexer,verbe,bet,verbes,פגע,"to hurt, to hit","blesser, atteindre"
+984,שְׂמֹאל,שמאל,smol,left,gauche,nom,bet,grammaire,,,
+985,קׇרְבָּן,קרבן,korban,victim; sacrifice,victime ; sacrifice,nom,bet,societe,קרב,near; fight,proche ; combat
+986,הוֹגֵן,הוגן,hogen,fair,"juste, équitable",adjectif,bet,adjectifs,הגן,"proper, fair","convenable, équitable"
+987,לְהָסִיר,להסיר,lehasir,"to remove, to take off","enlever, retirer",verbe,bet,verbes,סור,"to move aside, to remove","écarter, enlever"
+988,מַצְחִיק,מצחיק,matzchik,funny,drôle,adjectif,bet,adjectifs,צחק,to laugh,rire
+989,יוֹם שְׁלִישִׁי,יום שלישי,yom shlishi,Tuesday,mardi,nom,bet,temps,שלש,three,trois
+990,פְּרָט,פרט,prat,detail; individual,détail ; individu,nom,bet,essentiels,פרט,"detail, private","détail, privé"
+991,מַעְבָּדָה,מעבדה,ma'abada,"laboratory, lab",laboratoire,nom,bet,ecole,עבד,"to work, to serve","travailler, servir"
+992,אָהוּב,אהוב,ahuv,"beloved, dear; (אָהוּב עַל) favorite","aimé, chéri ; (אָהוּב עַל) préféré",adjectif,bet,emotions,אהב,to love,aimer
+993,שִׂמְלָה,שמלה,simla,dress,robe,nom,bet,vetements,,,
+994,מִכְנָסַיִם,מכנסים,michnasayim,"pants, trousers",pantalon,nom,bet,vetements,כנס,"to enter, to gather","entrer, rassembler"
+995,הֲבָנָה,הבנה,havana,understanding,compréhension,nom,bet,essentiels,בין,to understand; between,comprendre ; entre
+996,לְנַשֵּׁק,לנשק,lenashek,to kiss,embrasser (donner un baiser),verbe,bet,verbes,נשק,to kiss; weapon; to throw,embrasser ; arme ; lancer
+997,בְּדִיחָה,בדיחה,bdicha,joke,blague,nom,bet,essentiels,בדח,"to joke, joke","plaisanter, blague"
+998,לִשְׁאֹף,לשאף,lish'of,"to aspire (to); to inhale, to breathe in","aspirer (à) ; inspirer, inhaler",verbe,bet,verbes,שאף,,
+999,נִפְלָא,נפלא,nifla,wonderful (formal),merveilleux (soutenu),adjectif,bet,adjectifs,פלא,"wonder, marvel","merveille, prodige"
+1000,לָאַחֲרוֹנָה,לאחרונה,laacharona,"recently, lately","récemment, dernièrement",adverbe,bet,temps,אחר,"after, behind; other","après, derrière ; autre"
