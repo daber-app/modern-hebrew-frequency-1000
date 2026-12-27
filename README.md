@@ -8,7 +8,7 @@ An open, clean, developer-ready dataset of the **1,000 highest-frequency Modern 
 - **Part of speech**, **Ulpan level** (`aleph` / `bet` / `gimel` / `dalet`), and thematic **category**
 - **3-letter Hebrew root (*shoresh*)** with English and French root meanings
 
-Curated and released under **Creative Commons Attribution 4.0 (CC-BY-4.0)** from the linguistic corpus of **[Daber](https://getdaber.app/go/gh)** ([getdaber.app/en/](https://getdaber.app/en/)) — the offline-first Modern Hebrew learning app for iOS & Android (6,311 voiced words, 973 root families, 99 Ulpan lessons, and 14 real Israeli document breakdowns).
+Curated and released under **Creative Commons Attribution 4.0 (CC-BY-4.0)** from the linguistic corpus of **[Daber](https://getdaber.app/en/)** ([direct download](https://getdaber.app/go/gh)) — the offline-first Modern Hebrew learning app for iOS & Android (7,654 voiced words, 1,064 root families, 1,262 verbs, 99 Ulpan lessons, and 14 real Israeli document breakdowns).
 
 > 💡 **Free Zero-Login Companion Tool**: Try decoding real Israeli Hebrew bills, SMS, payslips, and leases in your browser at **[getdaber.app/en/tools/document-decoder/](https://getdaber.app/en/tools/document-decoder/)**.
 
@@ -70,4 +70,4 @@ Licensed under **[CC-BY-4.0](LICENSE)** (`Creative Commons Attribution 4.0 Inter
 
 You are free to share, adapt, train models, build flashcards, or integrate this dataset into educational apps (including commercial projects) as long as you include a clear attribution link:
 
-> *Data derived from `modern-hebrew-frequency-1000` by [Daber — Learn Modern Hebrew](https://getdaber.app/go/gh) (CC-BY-4.0).*
+> *Data derived from `modern-hebrew-frequency-1000` by [Daber — Learn Modern Hebrew](https://getdaber.app/en/) (CC-BY-4.0).*
